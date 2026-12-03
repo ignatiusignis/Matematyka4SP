@@ -8,3 +8,5 @@ Projektuj moduły według konkretnych umiejętności klasy 4; łącz powiązane 
 
 ## Porównanie z GWO 2026/2027 (robocze)
 Źródła: https://gwo.pl/matematyka4/ ; https://gwo.pl/przedmioty/matematyka/podstawy-programy-rozklady/ ; https://podreczniki.men.gov.pl/podreczniki/4535/show (168/1/2026). Porównano publiczny układ i opis zmian, nie cały podręcznik. Propozycje: wyraźnie uwzględnić porównania różnicowe i ilorazowe, mnożenie/dzielenie przez potęgi 10, analizę zadań tekstowych, równoważne zapisy dziesiętne; dodać objętość prostopadłościanu; ułamek jako wynik dzielenia i przeliczenia jednostek pola przesunąć do klasy 5; rozważyć przesunięcie podzielności (poza parzystością) i symetrii. Nie kopiować struktury GWO. Nadal potrzebna pełna mapa aktualnej podstawy.
+
+2026-12-03: właściciel zaakceptował proponowane korekty po porównaniu z GWO oraz kierunek różnicowania trudności. Szczegółowe zakresy liczbowe i zadania ustalane iteracyjnie dla każdego modułu. Rozpocząć od działań pisemnych. Pełna mapa wymagań pozostaje do wykonania.
