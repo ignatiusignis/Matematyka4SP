@@ -9,3 +9,6 @@ Zatwierdzono motto strony startowej i sekcje zastosowań praktycznych.
 Zapisano akceptację trzech funkcji przekrojowych, wymóg trudności dostosowanej do klasy i robocze porównanie z GWO 2026/2027.
 
 Zaakceptowano korekty zakresu i iteracyjny sposób rozwoju z bieżącą weryfikacją nauczyciela; działania pisemne jako pierwszy kandydat do pilotażu.
+
+## 0.1.0 — prototyp techniczny
+Dodano szkielet React, nawigację, ustawienia wyglądu, renderer bloków, przykładową lekcję dodawania, testy algorytmu i workflow na żądanie. Nie uruchomiono kompilacji ani testów przeglądarkowych. Istniejącej aplikacji działań pisemnych jeszcze nie zintegrowano. Brak pełnego audytu podstawy, generatorów, trzech poziomów, powtórek i zapisu postępów. Prototyp nie jest gotowy do pilotażu.
