@@ -4,3 +4,6 @@ Statusy: ZATWIERDZONE / PROPOZYCJA / ODŁOŻONE / ODRZUCONE. Zmiana zatwierdzone
 ZATWIERDZONE: jedna aplikacja zamiast osobnych podstron; wspólny rozszerzalny silnik; autorskie materiały zgodne z podstawą; bezpłatny dostęp do materiałów; uwzględnienie uczniów słabszych i zdolnych; samodzielne nadrabianie zaległości; stopniowe przejście od krótkich wizualnych wyjaśnień do tekstu i abstrakcji; wszystkie zabezpieczenia pedagogiczne z PEDAGOGIKA.md; krytyczna ocena pomysłów; kontrola efektów względem ustaleń; 3D, zaawansowane wzory, fizyka, PDF/offline jako kierunki docelowe.
 ODŁOŻONE (kierunek zaakceptowany do rozważenia, szczegóły niezatwierdzone): konta, powtórki, statystyki, klasy, zadania domowe, kartkówki iPad. Powiadomienia wyłącznie dyskretny dzwonek na ekranie startowym; bez push i maili. Sprawdziany na papierze na obecnym etapie.
 PROPOZYCJA: harmonogram adaptacyjny, konkretne technologie, pełny spis tematów, model danych, pilotaż i metryki.
+
+## 2026-12-03 — doprecyzowanie
+ZATWIERDZONE jako kierunek: usamodzielnianie ucznia, konkretne kompetencje zamiast sztucznych tematów, praktyczne zastosowania tam, gdzie naturalne. PROPOZYCJA: motto o skokach przez płotki na stronie startowej; ostateczne brzmienie i umiejscowienie do akceptacji.
