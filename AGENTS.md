@@ -9,3 +9,5 @@ Przed każdą zmianą przeczytaj ten plik, docs/USTALENIA.md oraz odpowiednie do
 - Przed zakończeniem etapu sprawdź zgodność efektu z dokumentacją, wykonaj dostępne testy, zapisz wyniki, ograniczenia i zmiany. Nie deklaruj niewykonanych testów.
 - Materiały publiczne bez logowania; przyszłe funkcje kont opisano w ROADMAP.md.
 - Wspólny modułowy silnik dla matematyki 4–8 i fizyki 7–8; 2D/3D, wzory, symulacje, dostępność, druk/offline.
+
+- Cel nadrzędny: stopniowo uniezależniaj ucznia od aplikacji; organizuj kurs wokół konkretnych kompetencji, nie sztucznych jednostek godzinowych.
