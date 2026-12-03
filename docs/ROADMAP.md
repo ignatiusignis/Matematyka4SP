@@ -9,3 +9,5 @@
 7. Kolejne klasy, fizyka, 3D, offline/PDF.
 ## Funkcje przyszłościowe (nie implementować teraz)
 Materiały bez logowania; opcjonalne konto korzystające docelowo z istniejącego logowania. Powtórki rozłożone w czasie: dyskretny dzwonek na ekranie startowym, bez popupów, push, e-maili i presji. Proste prywatne statystyki aktywności, regularności i wyników; czas nie jest miarą wiedzy. Klasy i nauczyciele, statystyki klas, zadawanie automatycznie sprawdzanych prac domowych, kartkówki na iPadach; sprawdziany papierowe. Przed wdrożeniem: uprawnienia, minimalizacja i retencja danych, bezpieczeństwo, dostępność, zasady szkoły, ocena ryzyka dla dzieci. Bez publicznych rankingów. Powiązać powtórki z pilotażem, zachowując niezależne pomiary.
+
+Zatwierdzone funkcje przekrojowe: dobrowolna diagnoza podstaw klas 1–3, wyzwania matematyczne, powtórki mieszane.
