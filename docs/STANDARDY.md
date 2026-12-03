@@ -12,3 +12,5 @@
 - [ ] Brak rozpraszaczy, zbędnego zbierania danych i presji.
 - [ ] Zaktualizowano ustalenia, roadmapę i changelog; raport dla właściciela: wynik, odstępstwa, ryzyka, testy.
 Tryby proponowane: Nauka, Zadania, Sprawdź się, Piaskownica tam gdzie uzasadniona. Sprawdziany docelowo papierowe; kartkówki cyfrowe opcjonalnie.
+
+- [ ] Każdy moduł ma jawne ograniczenia generatora dla klasy, wymagania wstępne i zakres podstawowy/rozszerzony. Wyzwania rozwijają rozumowanie, nie tylko wielkość liczb. Konkretne limity ustalić przed implementacją.
