@@ -16,3 +16,6 @@ ZATWIERDZONE: dobrowolna diagnoza podstaw klas 1–3, wyzwania matematyczne i po
 
 ## 2026-12-03 — akceptacja zakresu i iteracyjny rozwój
 ZATWIERDZONE: korekty zakresu po porównaniu z GWO, trzy ścieżki trudności (Podstawy, Standard, Wyzwanie), progresja między klasami jako kierunek. Szczegółowe limity i specyfikacje modułów ustalamy na bieżąco z nauczycielem przed implementacją danego modułu, nie wymagamy kompletnej specyfikacji wszystkich lekcji przed budową silnika. Nauczyciel weryfikuje materiał i trudność równolegle z nauczaniem klasy 4. Pierwszy kandydat do pilotażu: działania pisemne, z wykorzystaniem istniejącej aplikacji po przeglądzie. Pełne mapowanie aktualnej podstawy nadal wymagane; akceptacja kierunku nie oznacza zakończenia audytu.
+
+## 2026-12-03 — architektura
+ZATWIERDZONE: wspólny silnik i biblioteka niezależnych komponentów, React/TypeScript/Vite/KaTeX/Vitest, SVG/Canvas i Three.js docelowo. Prototyp 0.1.0 przed integracją istniejących aplikacji.
