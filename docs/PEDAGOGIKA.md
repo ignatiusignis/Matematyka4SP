@@ -20,3 +20,5 @@ Proponowany pilotaż: pomiar przed, po, po tygodniu i miesiącu; zadania papiero
 
 ## Samodzielność i sens nauki
 Wiedza + umiejętność zastosowania + samodzielne rozwiązywanie nowych problemów. Samo oglądanie nie wystarcza: uczeń musi ćwiczyć, uzasadniać i sprawdzać własne rozwiązania. Przy każdym dziale szukaj autentycznych zastosowań życiowych; nie wymuszaj sztucznych kontekstów. Problemy abstrakcyjne też są wartościowe. Proponowane motto do akceptacji: „Matematyka jest jak skoki przez płotki. Nie nauczysz się skakać, oglądając innych. Musisz sam wyjść na bieżnię i zacząć skakać.”
+
+Motto powyżej zatwierdzone przez właściciela 2026-12-03, do umieszczenia na stronie startowej, podpis Pan Ignacy.
