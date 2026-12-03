@@ -19,3 +19,6 @@ ZATWIERDZONE: korekty zakresu po porównaniu z GWO, trzy ścieżki trudności (P
 
 ## 2026-12-03 — architektura
 ZATWIERDZONE: wspólny silnik i biblioteka niezależnych komponentów, React/TypeScript/Vite/KaTeX/Vitest, SVG/Canvas i Three.js docelowo. Prototyp 0.1.0 przed integracją istniejących aplikacji.
+
+## 2026-12-03 — dydaktyka działań pisemnych
+ZATWIERDZONY kierunek: tryb nauki priorytetem; wyjaśnianie przyczyn i naprowadzanie na rozumowanie oraz autokorektę zamiast dyktowania czynności; osobne miejsce na cyfry pomocnicze bez zasłaniania cyfr głównych; stopniowe wycofywanie wsparcia i przenoszenie pracy do zeszytu. PROPOZYCJA właściciela: w samodzielnym ćwiczeniu w trybie nauki zaznaczenie kratki wyniku podświetla powiązane cyfry operandów; bez ujawniania wyniku, poza trybem nauki wyłączone. Szczegóły mapowania dla każdego algorytmu i etap wycofania pomocy do dopracowania.
