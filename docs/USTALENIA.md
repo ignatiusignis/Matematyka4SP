@@ -13,3 +13,6 @@ ZATWIERDZONE: motto na stronie startowej: „Matematyka jest jak skoki przez pł
 
 ## 2026-12-03 — funkcje przekrojowe
 ZATWIERDZONE: dobrowolna diagnoza podstaw klas 1–3, wyzwania matematyczne i powtórki mieszane jako funkcje przekrojowe, nie dodatkowe działy. Wymóg dostosowania zakresu i trudności do klasy. Konkretne limity generatorów i korekty spisu po porównaniu z GWO pozostają propozycjami.
+
+## 2026-12-03 — akceptacja zakresu i iteracyjny rozwój
+ZATWIERDZONE: korekty zakresu po porównaniu z GWO, trzy ścieżki trudności (Podstawy, Standard, Wyzwanie), progresja między klasami jako kierunek. Szczegółowe limity i specyfikacje modułów ustalamy na bieżąco z nauczycielem przed implementacją danego modułu, nie wymagamy kompletnej specyfikacji wszystkich lekcji przed budową silnika. Nauczyciel weryfikuje materiał i trudność równolegle z nauczaniem klasy 4. Pierwszy kandydat do pilotażu: działania pisemne, z wykorzystaniem istniejącej aplikacji po przeglądzie. Pełne mapowanie aktualnej podstawy nadal wymagane; akceptacja kierunku nie oznacza zakończenia audytu.
