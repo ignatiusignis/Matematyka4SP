@@ -3,3 +3,5 @@ Status: roboczy plan, nie zakończony audyt prawny ani programowy.
 Źródło do ponownej weryfikacji: https://dziennikustaw.gov.pl/D2026000037801.pdf oraz późniejsze nowelizacje. Wymagania IV–VI rozdzielamy dydaktycznie, nie przypisujemy MEN autorskiego podziału na klasy.
 Proponowane działy klasy 4: liczby naturalne; działania na liczbach naturalnych; działania pisemne; matematyka w życiu codziennym; geometria płaska; podzielność; ułamki zwykłe; ułamki dziesiętne; pola figur płaskich; bryły.
 Przed implementacją: sprawdź aktualny akt i okres obowiązywania, sporządź pełny spis tematów i mapę identyfikatorów wymagań, odróżnij obowiązkowe od uzupełniających; kontroluj pokrycie IV–VI i doświadczenia edukacyjne. Kolejność zbliżona materiałowo do GWO, bez kopiowania układu autorskiego, treści, zadań i ilustracji. Dotychczasowe 109 tematów to propozycja, nie zatwierdzona kompletna mapa.
+
+Projektuj moduły według konkretnych umiejętności klasy 4; łącz powiązane mikrotematy w etapy, bez sztucznego mnożenia tematów. Nie ograniczaj czasu nauki do jednostki lekcyjnej. Do każdego działu przewiduj autentyczne zastosowania, gdy istnieją.
