@@ -10,3 +10,6 @@ ZATWIERDZONE jako kierunek: usamodzielnianie ucznia, konkretne kompetencje zamia
 
 ## 2026-12-03 — akceptacja motta
 ZATWIERDZONE: motto na stronie startowej: „Matematyka jest jak skoki przez płotki. Nie nauczysz się skakać, oglądając innych. Musisz sam wyjść na bieżnię i zacząć skakać.” — Pan Ignacy. Zastosowania praktyczne przy działach zaakceptowane.
+
+## 2026-12-03 — funkcje przekrojowe
+ZATWIERDZONE: dobrowolna diagnoza podstaw klas 1–3, wyzwania matematyczne i powtórki mieszane jako funkcje przekrojowe, nie dodatkowe działy. Wymóg dostosowania zakresu i trudności do klasy. Konkretne limity generatorów i korekty spisu po porównaniu z GWO pozostają propozycjami.
