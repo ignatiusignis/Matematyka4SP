@@ -11,3 +11,6 @@
 Materiały bez logowania; opcjonalne konto korzystające docelowo z istniejącego logowania. Powtórki rozłożone w czasie: dyskretny dzwonek na ekranie startowym, bez popupów, push, e-maili i presji. Proste prywatne statystyki aktywności, regularności i wyników; czas nie jest miarą wiedzy. Klasy i nauczyciele, statystyki klas, zadawanie automatycznie sprawdzanych prac domowych, kartkówki na iPadach; sprawdziany papierowe. Przed wdrożeniem: uprawnienia, minimalizacja i retencja danych, bezpieczeństwo, dostępność, zasady szkoły, ocena ryzyka dla dzieci. Bez publicznych rankingów. Powiązać powtórki z pilotażem, zachowując niezależne pomiary.
 
 Zatwierdzone funkcje przekrojowe: dobrowolna diagnoza podstaw klas 1–3, wyzwania matematyczne, powtórki mieszane.
+
+## Aktualizacja kolejności prac — 2026-12-03
+Rozwój iteracyjny równolegle z nauczaniem klasy 4. Po ustaleniu architektury i minimalnego silnika rozpocząć od działań pisemnych (nie od pierwszego działu w menu). Przejrzeć istniejącą aplikację, ustalić zakres bieżącego modułu, dostosować, testować i dokumentować obserwacje. Szczegółowe zakresy kolejnych modułów ustalać przed ich implementacją. Nie blokować prototypu oczekiwaniem na komplet szczegółowych specyfikacji, ale zweryfikować wymagania podstawy dla wdrażanego modułu i pełne pokrycie przed wydaniem kursu.
