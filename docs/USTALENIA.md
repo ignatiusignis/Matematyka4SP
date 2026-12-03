@@ -7,3 +7,6 @@ PROPOZYCJA: harmonogram adaptacyjny, konkretne technologie, pełny spis tematów
 
 ## 2026-12-03 — doprecyzowanie
 ZATWIERDZONE jako kierunek: usamodzielnianie ucznia, konkretne kompetencje zamiast sztucznych tematów, praktyczne zastosowania tam, gdzie naturalne. PROPOZYCJA: motto o skokach przez płotki na stronie startowej; ostateczne brzmienie i umiejscowienie do akceptacji.
+
+## 2026-12-03 — akceptacja motta
+ZATWIERDZONE: motto na stronie startowej: „Matematyka jest jak skoki przez płotki. Nie nauczysz się skakać, oglądając innych. Musisz sam wyjść na bieżnię i zacząć skakać.” — Pan Ignacy. Zastosowania praktyczne przy działach zaakceptowane.
