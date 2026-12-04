@@ -44,3 +44,6 @@ Animacja samej cyfry; cztery warianty zadania tekstowego do zeszytu z odpowiedzi
 
 ## 0.3.0
 Odejmowanie: demonstracje zapisu i pożyczania, podobne zadania, zeszyt, kartkówka. Zaproszenie do kartkówki. Demonstracje bez animacji lotu cyfr; CI i urządzenia niepotwierdzone.
+
+## 0.3.1
+Przypięty pasek nawigacji, pomijanie dokumentacji przy automatycznej publikacji. Testy przed publikacją pozostają.
