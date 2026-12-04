@@ -19,3 +19,5 @@ Dz.U. 2026 poz. 378, s. 236, 247, 250: cele IV–VI obejmują obliczenia, analiz
 
 ## Audyt 0.13.0, 2026-12-04
 Zweryfikowano Dz.U. 2026 poz. 378, zał. 2, matematyka IV–VI, dział 1 pkt 1–2 (s. 237): system dziesiątkowy, porównanie i oś pokryte; zaokrąglanie brak, do dodania po uzgodnieniu. Rzymskie wymagane 1–3000; zakres projektu 1–3999 zachowany. Nowelizacja poz. 958 potwierdza rozpoczęcie w IV w 2026/27. Pkt 3–8 i 9–16 pozostają do mapowania w kolejnych modułach. Źródła https://eli.gov.pl/api/acts/DU/2026/378/text/O/D20260378.pdf i https://eli.gov.pl/api/acts/DU/2026/958/text/O/D20260958.pdf.
+
+0.14.0: dodano brakujące zaokrąglanie liczb naturalnych; kontrola wykonania i testy CI pozostają do potwierdzenia.
