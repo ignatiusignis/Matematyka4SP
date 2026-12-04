@@ -16,3 +16,5 @@
 .lesson-page{padding-bottom:45vh}@media print{.lesson-page{padding-bottom:0}}
 
 .place-equation,.place-equation .place-cell{font-size:1em}.place-grid .place-cell{position:relative}
+
+.top-dock{position:sticky;top:0;z-index:30;background:var(--panel);padding-top:env(safe-area-inset-top,0px);border-bottom:1px solid var(--line)}.top-dock header{padding:6px 12px;border:0;gap:6px}.lesson-controls{display:flex;align-items:center;gap:6px;padding:4px 12px 8px;flex-wrap:wrap}.lesson-controls button:last-child{margin-left:auto}.lesson-controls button{padding:6px 10px}.lesson-page{scroll-margin-top:130px}.written-entry{scroll-margin-top:140px}@media print{.top-dock{display:none}}
