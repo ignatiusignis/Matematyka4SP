@@ -68,3 +68,6 @@ Uproszczone nazwy umiejętności dzielenia, bez zmian algorytmów.
 
 ## 0.5.2
 Ukryto redundantne zdania o celu czterech działań pisemnych; bez zmian algorytmów.
+
+## 0.6.0
+Trening mieszany, ukryty prototyp, realistyczniejsze zadania, cache generatora dodawania, strukturalne pola dodawania i mnożenia, trzecie zadanie kartkówki mnożenia z zerami, pomoc odejmowania, testy regresji. Przegląd statyczny; niepotwierdzone CI i urządzenia. Pozostały: pełna animacja dzielenia, brak podpowiedzi w kartkówce zer, pełny audyt podstawy i pomiary wydajności.
