@@ -119,3 +119,6 @@ Osobny krok mnemotechniki, rozszerzone przykłady dodawania, kolorowy rozkład p
 
 ## 0.13.0
 Poprawki generatorów, miarka 1 cm, odstępy pola odpowiedzi, akceptacja grupowania cyfr na osi. Trening mieszany 15 etapów, w tym dwa zadania konstrukcyjne. Testy regresji dodane. Uruchomienie publikacji 47424778471 zgłoszone jako pending; wynik niepotwierdzony. Audyt podstawy: brak zaokrąglania, zakres rzymski ponad minimum. Testy urządzeń i pomiary wydajności otwarte.
+
+## 0.14.0
+Zaokrąglanie: oś, reguła połowy, sześć rzędów, praktyka, trzy zadania życiowe, kartkówka i trening mieszany. Testy brzegowe dodane, wyniki CI i urządzenia niepotwierdzone.
