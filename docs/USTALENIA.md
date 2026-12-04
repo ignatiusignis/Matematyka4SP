@@ -93,3 +93,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: osobny krok mnemotechniki, dodatkowe przykłady dodawania XII,LX,LXX; łączenie przez rozkład dziesiętny na tysiące, setki, dziesiątki i jedności, pomijanie zer.
 
 2026-12-04: zaakceptowano poprawki audytu i trening mieszany liczb naturalnych. Zakres rzymski 3999 zachowany mimo minimum IV–VI 3000. Zaokrąglanie do uzgodnienia.
+
+2026-12-04: zaakceptowano dodanie zaokrąglania liczb naturalnych. Roboczy zakres do miliona jako rząd zaokrąglenia, liczby do 100 mln; oś, reguła, praktyka, kartkówka i trening mieszany.
