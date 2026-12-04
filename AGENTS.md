@@ -11,3 +11,5 @@ Przed każdą zmianą przeczytaj ten plik, docs/USTALENIA.md oraz odpowiednie do
 - Wspólny modułowy silnik dla matematyki 4–8 i fizyki 7–8; 2D/3D, wzory, symulacje, dostępność, druk/offline.
 
 - Cel nadrzędny: stopniowo uniezależniaj ucznia od aplikacji; organizuj kurs wokół konkretnych kompetencji, nie sztucznych jednostek godzinowych.
+
+- Przed implementacją każdego działania pisemnego obowiązkowo porównaj je ekran po ekranie z dopracowanym dodawaniem i checklistą „Wzorzec obowiązkowy” w docs/STANDARDY.md. Nie uznawaj modułu za gotowy przy brakach; raportuj je jawnie.
