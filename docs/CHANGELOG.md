@@ -95,3 +95,6 @@ Porównywanie i porządkowanie liczb, demonstracja kolejnych cyfr, kafelki Point
 
 ## 0.10.1
 Animacja znaku i rozsuwania kafelków, mniejsze przykłady porównywania. Testy interakcji na iPadzie i CI do potwierdzenia.
+
+## 0.10.2
+Przechwytywanie wskaźnika na stabilnym kontenerze zamiast przemieszczanego kafelka; puszczenie w obrębie kontenera zachowuje kolejność. Test urządzeń do potwierdzenia.
