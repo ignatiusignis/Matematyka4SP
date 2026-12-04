@@ -47,3 +47,6 @@ Odejmowanie: demonstracje zapisu i pożyczania, podobne zadania, zeszyt, kartkó
 
 ## 0.3.1
 Przypięty pasek nawigacji, pomijanie dokumentacji przy automatycznej publikacji. Testy przed publikacją pozostają.
+
+## 0.3.2
+Domyślna kratka odejmowania i pozostałych działań zgodna z kolejnością algorytmu. Publikacja i testy urządzeń do potwierdzenia.
