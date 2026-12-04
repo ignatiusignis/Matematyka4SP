@@ -81,3 +81,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: usunięto zadanie do zeszytu z odczytywania i zapisywania liczb. Nie dublować odpowiedzi w zeszycie i aplikacji bez dodatkowego celu dydaktycznego.
 
 2026-12-04: porównywanie i porządkowanie do 100 mln, przeciąganie Pointer Events oraz zamiana dwóch kafelków dotykiem/klawiaturą; bez wymuszonego zeszytu. Kartkówka początkowo z porównywania.
+
+2026-12-04: większa kratka znaku, animacja przeniesienia znaku, mniejsze przykłady z podpisami liczb, płynne wstawianie kafelka przy przeciąganiu; alternatywa zamiany dotykiem pozostaje.
