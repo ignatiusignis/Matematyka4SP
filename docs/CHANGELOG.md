@@ -65,3 +65,6 @@ Kratki pomocnicze w demonstracjach, schodki iloczynów częściowych, większe o
 
 ## 0.5.1
 Uproszczone nazwy umiejętności dzielenia, bez zmian algorytmów.
+
+## 0.5.2
+Ukryto redundantne zdania o celu czterech działań pisemnych; bez zmian algorytmów.
