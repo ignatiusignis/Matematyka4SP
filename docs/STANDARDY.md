@@ -28,3 +28,5 @@ Przed nowym tematem przeczytaj kod PlaceValueDemo, AdditionPractice, grade4 i Wr
 - [ ] Przypięta nawigacja i klawiatura, rezerwa przewijania, klawiatura fizyczna; sprawdź telefon/iPad i tryb ciemny. Raportuj każdą brakującą funkcję.
 
 - [ ] Wizualizacja ma widoczne małe kratki, jeśli polecenie odwołuje się do nich. Iloczyny częściowe mają schodek i brak kratek w przesuniętych pozycjach; strzałki przesuwania duże i opisane.
+
+- [ ] Poza działaniami pisemnymi dobieraj ćwiczenia, kartkówki i zastosowania do rzeczywistego celu; nie wymuszaj ich w teorii. Nie wymagaj pojęć jeszcze niewprowadzonych.
