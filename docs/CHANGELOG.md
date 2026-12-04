@@ -29,3 +29,5 @@ Poprawiono cofanie skreślenia, kolejność rzędów przeniesień, usunięto prz
 Przypięta klawiatura w WrittenExercise, odstęp na przewijanie, safe-area iPad/iPhone, układ 5/10 kolumn, fizyczna klawiatura i nawigacja strzałkami. Niepotwierdzone testy przeglądarkowe i publikacja; stary Addition nadal wymaga migracji.
 
 Przeniesiono nawigację etapów nad ćwiczenie. ResizeObserver mierzy wysokość klawiatury i rezerwuje odpowiedni odstęp z zapasem 16 px. Testy urządzeń i publikacja niepotwierdzone.
+
+Dzielenie: usunięto powtórzenie początkowej części dzielnej pod działaniem; kolejne liczby po sprowadzeniu cyfry są pustymi edytowalnymi polami i podlegają walidacji. Dodano regresję braku ujawniania cyfr. Stopniowa aktywacja i niezależność układu od wyniku nadal do wykonania; CI niepotwierdzone.
