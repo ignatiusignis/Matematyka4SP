@@ -14,3 +14,5 @@
 .skill-select{display:grid;gap:8px}.skill-select select{font:inherit;color:inherit;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px;width:100%}.place-demo{text-align:center}.place-equation{display:flex;align-items:center;justify-content:center;gap:3px;font-size:1.6em;margin:20px auto}.place-grid{display:grid;grid-template-columns:24px repeat(3,minmax(64px,100px));justify-content:center;align-items:center;gap:3px;margin:20px auto}.place-cell{display:grid;place-items:center;min-height:44px;font-size:1.4em;border-radius:4px}.place-equation .place-cell{min-width:24px}.place-grid .place-cell{border:1px solid var(--line)}.place-grid small{font-size:.75em}.place-rule{grid-column:2/-1;border-top:3px solid currentColor}.place-h{background:#e5e9f5;color:#354b75}.place-t{background:#e0eee4;color:#315d42}.place-u{background:#f5e8d8;color:#79532b}
 
 .lesson-page{padding-bottom:45vh}@media print{.lesson-page{padding-bottom:0}}
+
+.place-equation,.place-equation .place-cell{font-size:1em}.place-grid .place-cell{position:relative}
