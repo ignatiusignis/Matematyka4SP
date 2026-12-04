@@ -62,3 +62,6 @@ Mnożenie pisemne: animacja zapisu, kroki przeniesień i iloczynów częściowyc
 
 ## 0.4.1
 Kratki pomocnicze w demonstracjach, schodki iloczynów częściowych, większe opisane strzałki. Testy urządzeń do potwierdzenia.
+
+## 0.5.1
+Uproszczone nazwy umiejętności dzielenia, bez zmian algorytmów.
