@@ -61,3 +61,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: mnożenie – zakres roboczy trzycyfrowa mnożna, jedno- i dwucyfrowy mnożnik, końcowe zera w obu czynnikach. Do testów nauczyciela.
 
 2026-12-04: schodek po pierwszym iloczynie, trzy odcinki: dół, lewo, dół; osobny krok nauki. Dzielenie kl.4 przez jedną cyfrę, bez reszty końcowej, także zero w ilorazie.
+
+2026-12-04: zatwierdzone nazwy umiejętności: „Łatwe dzielenie” i „Dzielenie pisemne”. Nazwę „Dzielenie z resztą” zachować dla osobnego tematu w późniejszej klasie, z resztą końcową.
