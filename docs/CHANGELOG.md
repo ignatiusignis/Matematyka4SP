@@ -77,3 +77,6 @@ System dziesiątkowy: tabela pozycji, wartość cyfry, licznik, zero, wskazywani
 
 ## 0.8.0
 Wprowadzenie liczb naturalnych, liczenie, zero, nieskończoność, cyfry, rozpoznawanie, zeszyt i kartkówka. Testy urządzeń i CI do potwierdzenia.
+
+## 0.8.1
+Uproszczono wprowadzenie liczb naturalnych: trzy demonstracje i zadanie kolejnych liczb, bez klasyfikacji i kartkówki. CI i urządzenia do potwierdzenia.
