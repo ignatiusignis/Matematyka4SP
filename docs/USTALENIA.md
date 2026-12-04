@@ -37,3 +37,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: klawiatura aplikacji przypięta u dołu podczas ćwiczeń, równoczesna obsługa klawiatury fizycznej. Układ responsywny i nawigacja strzałkami jako decyzje implementacyjne.
 
 2026-12-04: nawigacja Wstecz/Dalej nad ćwiczeniem; dolna rezerwa miejsca dopasowana do rzeczywistej wysokości przypiętej klawiatury.
+
+2026-12-04: zaakceptowano powtarzanie podobnych zadań na tym samym etapie oraz kartkówki do samooceny (domyślnie 3 zadania, bez podpowiedzi, wynik na końcu). Wzorzec funkcjonalny: dzialaniapisemne.
