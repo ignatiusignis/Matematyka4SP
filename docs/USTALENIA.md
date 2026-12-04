@@ -89,3 +89,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: dodano praktyczne odczyty skali: termometr bez temperatur ujemnych, miarka, wodowskaz (stan wody, nie głębokość). Przed kartkówką.
 
 2026-12-04: liczby rzymskie 1–3999 jako zakres podstawowy; maksymalnie trzy powtórzenia I,X,C,M; odejmowanie pojedynczego I,X,C wyłącznie w parach IV,IX,XL,XC,CD,CM. Mnemotechnika Lody Czekoladowe Dobrze Mrożone. Klawiatura symboli, praktyka i kartkówka.
+
+2026-12-04: osobny krok mnemotechniki, dodatkowe przykłady dodawania XII,LX,LXX; łączenie przez rozkład dziesiętny na tysiące, setki, dziesiątki i jedności, pomijanie zer.
