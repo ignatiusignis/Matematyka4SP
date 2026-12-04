@@ -53,3 +53,6 @@ Domyślna kratka odejmowania i pozostałych działań zgodna z kolejnością alg
 
 ## 0.3.3
 Wspólna animowana demonstracja zapisu odejmowania i dodawania, prostsze instrukcje, obowiązkowa checklista zgodności. Animacja pożyczania i rozdzielenie jego etapów oraz pomoc w lokalizacji błędu w odejmowaniu pozostają do wykonania. Testy urządzeń niepotwierdzone.
+
+## 0.3.4
+Pożyczanie rozbite na kolejne wymiany i obliczenia, większe cyfry pomocnicze, instrukcje skreślania. Testy urządzeń niepotwierdzone.
