@@ -71,3 +71,6 @@ Ukryto redundantne zdania o celu czterech działań pisemnych; bez zmian algoryt
 
 ## 0.6.0
 Trening mieszany, ukryty prototyp, realistyczniejsze zadania, cache generatora dodawania, strukturalne pola dodawania i mnożenia, trzecie zadanie kartkówki mnożenia z zerami, pomoc odejmowania, testy regresji. Przegląd statyczny; niepotwierdzone CI i urządzenia. Pozostały: pełna animacja dzielenia, brak podpowiedzi w kartkówce zer, pełny audyt podstawy i pomiary wydajności.
+
+## 0.7.0
+System dziesiątkowy: tabela pozycji, wartość cyfry, licznik, zero, wskazywanie cyfr, zadanie do zeszytu i kartkówka. Testy urządzeń i pełna mapa podstawy niepotwierdzone.
