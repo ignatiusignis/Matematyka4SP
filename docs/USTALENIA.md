@@ -55,3 +55,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: domyślna aktywna kratka zgodna z kolejnością algorytmu: dodawanie i odejmowanie jedności wyniku, mnożenie pierwsza kratka pierwszego iloczynu od prawej, dzielenie pierwsza kratka ilorazu od lewej. Dotyczy także podobnych zadań i kartkówek; bez podświetlania operandów w kartkówce.
 
 2026-12-04: użytkownik wymaga pełnej zgodności kolejnych działań z dopracowanym dodawaniem, w szczególności animacji i języka klasy 4. Szczegółowa kontrola w STANDARDY.md.
+
+2026-12-04: pożyczanie wyjaśniać przez skreślenia i wymianę wartości, osobny krok każdej wymiany przez zero, większe cyfry pomocnicze. Mnożenie następne, pełna checklista obowiązuje.
