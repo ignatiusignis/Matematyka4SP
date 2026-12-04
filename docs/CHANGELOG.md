@@ -41,3 +41,6 @@ Ujednolicono czcionkę działania poziomego, animacja ustawiania drugiego skład
 
 ## 0.2.2
 Animacja samej cyfry; cztery warianty zadania tekstowego do zeszytu z odpowiedzią na tym samym ekranie i przyciskiem Podobne zadanie. Testy niepotwierdzone.
+
+## 0.3.0
+Odejmowanie: demonstracje zapisu i pożyczania, podobne zadania, zeszyt, kartkówka. Zaproszenie do kartkówki. Demonstracje bez animacji lotu cyfr; CI i urządzenia niepotwierdzone.
