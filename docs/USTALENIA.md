@@ -83,3 +83,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: porównywanie i porządkowanie do 100 mln, przeciąganie Pointer Events oraz zamiana dwóch kafelków dotykiem/klawiaturą; bez wymuszonego zeszytu. Kartkówka początkowo z porównywania.
 
 2026-12-04: większa kratka znaku, animacja przeniesienia znaku, mniejsze przykłady z podpisami liczb, płynne wstawianie kafelka przy przeciąganiu; alternatywa zamiany dotykiem pozostaje.
+
+2026-12-04: zaakceptowano oś liczbową: budowa, odczyt, zaznaczanie dotykiem i przeciąganiem, skala, brakujące liczby, osie bez widocznego zera, kartkówka. Bez liczb ujemnych i wymuszonego zeszytu; bez automatycznej wartości punktu w ćwiczeniu.
