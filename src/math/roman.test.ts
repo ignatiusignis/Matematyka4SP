@@ -1,0 +1,1 @@
+import {it,expect} from 'vitest';import {roman,arabic} from './roman';it('round trips every number',()=>{for(let n=1;n<=3999;n++)expect(arabic(roman(n))).toBe(n)});it('rejects invalid forms',()=>{for(const s of ['IIII','VV','IL','IC','IIV','XXXX','MMMM',''])expect(arabic(s)).toBeNull();expect(roman(3999)).toBe('MMMCMXCIX')});
