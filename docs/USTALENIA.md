@@ -41,3 +41,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: zaakceptowano powtarzanie podobnych zadań na tym samym etapie oraz kartkówki do samooceny (domyślnie 3 zadania, bez podpowiedzi, wynik na końcu). Wzorzec funkcjonalny: dzialaniapisemne.
 
 2026-12-04: nauka według nazwanych umiejętności wybieranych z listy, wewnątrz kroki wizualizacji sterowane przez ucznia. Pierwsza umiejętność: zapis działania pisemnego. Tekst dla dziecka klasy 4, spokojne kolory, krótkie wyjaśnienia połączone z obrazem.
+
+2026-12-04: ciągłość przykładu między zapisem a dodawaniem bez przeniesień; wizualizacje krokowe także dla przeniesień, start od prawej, rezerwa przewijania pod lekcją, jasne polecenia. Pomoc po błędzie wskazuje pole bez odpowiedzi, tylko w nauce.
