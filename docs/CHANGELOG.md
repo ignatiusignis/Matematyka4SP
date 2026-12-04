@@ -86,3 +86,6 @@ Poprawki tabeli, puste pozycje wiodące, progresja wskazywania cyfr, licznik z c
 
 ## 0.9.0
 Odczytywanie i zapisywanie liczb, demonstracje grup, progresja, zera, zeszyt i kartkówka. Testy konwertera i generatora. CI, urządzenia i pełna mapa podstawy do potwierdzenia.
+
+## 0.9.1
+Usunięto zbędny etap zeszytowy z zapisywania liczb, skorygowano indeks kartkówki. Publikacja do potwierdzenia.
