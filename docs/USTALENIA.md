@@ -65,3 +65,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: zatwierdzone nazwy umiejętności: „Łatwe dzielenie” i „Dzielenie pisemne”. Nazwę „Dzielenie z resztą” zachować dla osobnego tematu w późniejszej klasie, z resztą końcową.
 
 2026-12-04: ukryć redundantny opis celu w czterech lekcjach działań pisemnych, zachować wymagania wstępne i cel w danych lekcji.
+
+2026-12-04: trening mieszany bez limitu, zadania praktyczne na końcu tematów, prototyp ukryty, kontrola i optymalizacja zatwierdzone.
