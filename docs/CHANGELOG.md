@@ -116,3 +116,6 @@ Liczby rzymskie 1–3999, przykłady zasad, klawiatura symboli, progresja, zasto
 
 ## 0.12.1
 Osobny krok mnemotechniki, rozszerzone przykłady dodawania, kolorowy rozkład pozycyjny z przykładami zer. Publikacja i wygląd do potwierdzenia.
+
+## 0.13.0
+Poprawki generatorów, miarka 1 cm, odstępy pola odpowiedzi, akceptacja grupowania cyfr na osi. Trening mieszany 15 etapów, w tym dwa zadania konstrukcyjne. Testy regresji dodane. Uruchomienie publikacji 47424778471 zgłoszone jako pending; wynik niepotwierdzony. Audyt podstawy: brak zaokrąglania, zakres rzymski ponad minimum. Testy urządzeń i pomiary wydajności otwarte.
