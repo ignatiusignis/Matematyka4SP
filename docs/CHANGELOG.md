@@ -80,3 +80,6 @@ Wprowadzenie liczb naturalnych, liczenie, zero, nieskończoność, cyfry, rozpoz
 
 ## 0.8.1
 Uproszczono wprowadzenie liczb naturalnych: trzy demonstracje i zadanie kolejnych liczb, bez klasyfikacji i kartkówki. CI i urządzenia do potwierdzenia.
+
+## 0.8.2
+Poprawki tabeli, puste pozycje wiodące, progresja wskazywania cyfr, licznik z czterema przyrostami, uproszczenie teorii zera. Testy CI i urządzeń do potwierdzenia.
