@@ -1,0 +1,4 @@
+import {it,expect} from 'vitest';import {words,checkWords,checkDigits,numberTask} from './numberWords';
+it('Polish group forms',()=>{expect(words(2005017)).toBe('dwa miliony pięć tysięcy siedemnaście');expect(words(12000)).toBe('dwanaście tysięcy');expect(words(100000000)).toBe('sto milionów');expect(words(0)).toBe('zero');expect(words(4000007)).toBe('cztery miliony siedem')});
+it('valid alternatives and spelling',()=>{expect(checkWords(1001,'jeden tysiąc jeden')).toBe('correct');expect(checkWords(5000,'piec tysiecy')).toBe('spelling');expect(checkWords(5000,'sześć tysięcy')).toBe('wrong');expect(checkDigits(40007,'40 007')).toBe(true);expect(checkDigits(40007,'040007')).toBe(false)});
+it('generator limits',()=>{for(let i=0;i<100;i++){const n=numberTask(i,true);expect(n).toBeLessThanOrEqual(100000000);expect(n).toBeGreaterThan(0)}});
