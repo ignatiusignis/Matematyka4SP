@@ -16,3 +16,5 @@ Zatwierdzone funkcje przekrojowe: dobrowolna diagnoza podstaw klas 1–3, wyzwan
 Rozwój iteracyjny równolegle z nauczaniem klasy 4. Po ustaleniu architektury i minimalnego silnika rozpocząć od działań pisemnych (nie od pierwszego działu w menu). Przejrzeć istniejącą aplikację, ustalić zakres bieżącego modułu, dostosować, testować i dokumentować obserwacje. Szczegółowe zakresy kolejnych modułów ustalać przed ich implementacją. Nie blokować prototypu oczekiwaniem na komplet szczegółowych specyfikacji, ale zweryfikować wymagania podstawy dla wdrażanego modułu i pełne pokrycie przed wydaniem kursu.
 
 2026-12-04: rozpoczęto etap 0.2.0 A — prototyp wspólnych kratek. Następnie korekta układów i walidacji, przegląd starej aplikacji, przesuwanie zer, lekcje i zadania do zeszytu, testy urządzeń.
+
+Etap B rozpoczęty: klawiatura wspólnego prototypu dodana; następnie migracja Addition, pola pomocnicze niezależne od wyniku, modele pożyczania i dzielenia oraz Skreśl.
