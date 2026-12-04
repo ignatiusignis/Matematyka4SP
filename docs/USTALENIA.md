@@ -49,3 +49,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: animować wyłącznie cyfrę, kratka nieruchoma. Podobne zadania także do zeszytu. Dodawanie jako wzorzec dydaktyczny pozostałych działań, z adaptacją do algorytmu.
 
 2026-12-04: zaproszenie do dobrowolnej kartkówki po nauce. Odejmowanie według wzorca dodawania; roboczy zakres generatora 100–999, odejmowane liczby od 10 do odjemnej. Wersja 0.3.0 jako nowy temat.
+
+2026-12-04: przypięty górny pasek nawigacji lekcji, dolna klawiatura pozostaje. Publikacja po zmianach kodu, bez zmian wyłącznie dokumentacyjnych; grupować zmiany w jeden commit gdy dostępne.
