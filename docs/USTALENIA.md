@@ -91,3 +91,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: liczby rzymskie 1–3999 jako zakres podstawowy; maksymalnie trzy powtórzenia I,X,C,M; odejmowanie pojedynczego I,X,C wyłącznie w parach IV,IX,XL,XC,CD,CM. Mnemotechnika Lody Czekoladowe Dobrze Mrożone. Klawiatura symboli, praktyka i kartkówka.
 
 2026-12-04: osobny krok mnemotechniki, dodatkowe przykłady dodawania XII,LX,LXX; łączenie przez rozkład dziesiętny na tysiące, setki, dziesiątki i jedności, pomijanie zer.
+
+2026-12-04: zaakceptowano poprawki audytu i trening mieszany liczb naturalnych. Zakres rzymski 3999 zachowany mimo minimum IV–VI 3000. Zaokrąglanie do uzgodnienia.
