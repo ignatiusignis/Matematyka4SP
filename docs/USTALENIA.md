@@ -47,3 +47,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: poprawki numerowane trzecią częścią wersji; 0.2.1. Równa wielkość tekstu polecenia i działania poziomego, większe cyfry w kratkach. Animacja przenoszenia cyfr wzorowana na dzialaniapisemne (800 ms, respektuje ograniczenie ruchu). Zadanie do zeszytu: jawne polecenie zapisu pisemnego, treść także przy wpisywaniu wyniku.
 
 2026-12-04: animować wyłącznie cyfrę, kratka nieruchoma. Podobne zadania także do zeszytu. Dodawanie jako wzorzec dydaktyczny pozostałych działań, z adaptacją do algorytmu.
+
+2026-12-04: zaproszenie do dobrowolnej kartkówki po nauce. Odejmowanie według wzorca dodawania; roboczy zakres generatora 100–999, odejmowane liczby od 10 do odjemnej. Wersja 0.3.0 jako nowy temat.
