@@ -107,3 +107,6 @@ Interaktywna oś liczbowa, skale od 1 do miliona, odczyt i zaznaczanie, brakują
 
 ## 0.11.1
 Wyłączono zaznaczanie tekstu na osi, zapobieganie domyślnej akcji podczas przeciągania, osobny wiersz pola odpowiedzi i odstępy dla obrysu fokusu. Test przeglądarkowy do potwierdzenia.
+
+## 0.11.2
+Trzy praktyczne przyrządy SVG, losowe odczyty, zaznaczanie długości, test generatora. CI i urządzenia do potwierdzenia.
