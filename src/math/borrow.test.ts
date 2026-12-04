@@ -1,0 +1,1 @@
+import {it,expect} from 'vitest';import {borrowHistory,validHistory} from './borrow';it('borrows across zeros',()=>{expect(borrowHistory(10000,987)).toEqual([['0'],['10','9'],['10','9'],['10','9'],['10']]);expect(validHistory(['9'],['10','9'])).toBe(true);expect(validHistory(['10'],['10','9'])).toBe(false)});
