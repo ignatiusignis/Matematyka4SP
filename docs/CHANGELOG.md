@@ -98,3 +98,6 @@ Animacja znaku i rozsuwania kafelków, mniejsze przykłady porównywania. Testy 
 
 ## 0.10.2
 Przechwytywanie wskaźnika na stabilnym kontenerze zamiast przemieszczanego kafelka; puszczenie w obrębie kontenera zachowuje kolejność. Test urządzeń do potwierdzenia.
+
+## 0.10.3
+Stałe strefy upuszczania, tolerancja granicy 12 px i margines upuszczenia 40 px, animacja niezależna od wykrywania pozycji. Dodano test regresji stref; CI i urządzenia do potwierdzenia.
