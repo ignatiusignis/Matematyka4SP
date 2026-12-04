@@ -24,3 +24,5 @@
 .step-first{border-right:3px solid currentColor!important}.demo-step.step-draw{animation:draw-step .8s ease-out both}@keyframes draw-step{from{clip-path:inset(0 100% 100% 0)}to{clip-path:inset(0)}}@media(prefers-reduced-motion:reduce){.demo-step.step-draw{animation:none}}.place-grid .div-selected{outline:3px solid var(--accent);outline-offset:-3px}.place-grid button.place-cell{padding:0;min-width:0}
 
 .axis-answer{display:grid;gap:12px;width:min(100%,320px);margin:12px 0 16px}.axis-answer input{width:100%;min-width:0}.axis-check{margin:0 0 8px}
+
+.roman-symbols{display:grid;grid-template-columns:repeat(auto-fit,minmax(85px,1fr));gap:10px;margin:20px 0}.roman-symbols>div,.roman-example>span{border:1px solid #8796a5;border-radius:6px;padding:12px;text-align:center;background:rgba(86,135,179,.12)}.roman-symbols>div{display:grid;gap:6px}.roman-symbols strong,.roman-example>span{font-size:2rem}.roman-example,.roman-pad{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}.roman-equation{text-align:center;font-size:1.6rem;margin:20px 0;overflow-wrap:anywhere}.roman-pad button{min-width:44px;min-height:44px}
