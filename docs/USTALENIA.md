@@ -35,3 +35,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: zatwierdzone poprawki UI: cofanie skreślenia przez ponowne Skreśl, bez zbędnych pól przed mnożną, delikatne błękitne podświetlenie, przeniesienia dla jedności mnożnika najniżej, kolejne wyżej.
 
 2026-12-04: klawiatura aplikacji przypięta u dołu podczas ćwiczeń, równoczesna obsługa klawiatury fizycznej. Układ responsywny i nawigacja strzałkami jako decyzje implementacyjne.
+
+2026-12-04: nawigacja Wstecz/Dalej nad ćwiczeniem; dolna rezerwa miejsca dopasowana do rzeczywistej wysokości przypiętej klawiatury.
