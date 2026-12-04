@@ -125,3 +125,6 @@ Zaokrąglanie: oś, reguła połowy, sześć rzędów, praktyka, trzy zadania ż
 
 ## 0.14.1
 Jawne granice przedziału w demonstracjach wszystkich sześciu rzędów. Osobny komunikat dla dokładnej wielokrotności. CI do potwierdzenia.
+
+### Kontrola 0.14.1
+GitHub Actions 47426734167: npm install, npm test, npm run build, pomiar rozmiaru i deploy zakończone sukcesem (commit a902dc61fc884f7ec061321101ff7ba0160f954b). Przegląd kodu: sześć rzędów zaokrąglania, granice i połowa poprawne, 16 etapów treningu mieszanego, poprawki generatorów i miarki obecne. Generator zaokrąglania ma niższe maksima dla małych rzędów (np. 999999 dla dziesiątek), kartkówka obejmuje tylko trzy pierwsze rzędy. Trzy ścieżki trudności i powtórki odroczone nadal otwarte. Brak niezależnych testów przeglądarkowych/iPad, pomiarów czasu działania i pełnego audytu IV–VI. Dział 1 kandydat do pilotażu, nie certyfikat pełnej zgodności kursu.
