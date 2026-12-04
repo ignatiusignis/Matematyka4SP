@@ -77,3 +77,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: poprawa tabeli pozycji bez obcinania i zer wiodących, progresja ćwiczeń do 100 mln, licznik +1/+10/+100/+1000, bez wymuszonego zadania przy zerze. Usunięcie demonstracji wyboru pozycji 7 i zadania do zeszytu jako interpretacja uwag nauczyciela.
 
 2026-12-04: zaakceptowano odczytywanie i zapisywanie do 100 mln, grupy kolorystyczne w nauce, zera, zeszyt i kartkówkę; przeniesiono konwerter z Zapisywanie-liczb. Brak polskich znaków rozróżniany od błędu liczbowego.
+
+2026-12-04: usunięto zadanie do zeszytu z odczytywania i zapisywania liczb. Nie dublować odpowiedzi w zeszycie i aplikacji bez dodatkowego celu dydaktycznego.
