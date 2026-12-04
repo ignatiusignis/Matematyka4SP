@@ -51,3 +51,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: zaproszenie do dobrowolnej kartkówki po nauce. Odejmowanie według wzorca dodawania; roboczy zakres generatora 100–999, odejmowane liczby od 10 do odjemnej. Wersja 0.3.0 jako nowy temat.
 
 2026-12-04: przypięty górny pasek nawigacji lekcji, dolna klawiatura pozostaje. Publikacja po zmianach kodu, bez zmian wyłącznie dokumentacyjnych; grupować zmiany w jeden commit gdy dostępne.
+
+2026-12-04: domyślna aktywna kratka zgodna z kolejnością algorytmu: dodawanie i odejmowanie jedności wyniku, mnożenie pierwsza kratka pierwszego iloczynu od prawej, dzielenie pierwsza kratka ilorazu od lewej. Dotyczy także podobnych zadań i kartkówek; bez podświetlania operandów w kartkówce.
