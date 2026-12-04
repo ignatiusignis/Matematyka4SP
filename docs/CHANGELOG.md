@@ -31,3 +31,5 @@ Przypięta klawiatura w WrittenExercise, odstęp na przewijanie, safe-area iPad/
 Przeniesiono nawigację etapów nad ćwiczenie. ResizeObserver mierzy wysokość klawiatury i rezerwuje odpowiedni odstęp z zapasem 16 px. Testy urządzeń i publikacja niepotwierdzone.
 
 Dzielenie: usunięto powtórzenie początkowej części dzielnej pod działaniem; kolejne liczby po sprowadzeniu cyfry są pustymi edytowalnymi polami i podlegają walidacji. Dodano regresję braku ujawniania cyfr. Stopniowa aktywacja i niezależność układu od wyniku nadal do wykonania; CI niepotwierdzone.
+
+Pierwsza iteracja lekcji dodawania: generatory bez przeniesień, z jednym i wieloma przeniesieniami, podobne zadanie, kartkówka 3 zadań. Kartkówka na razie jako ostatni etap lekcji, osobne menu i szczegółowy przegląd odpowiedzi do wykonania. Układ pól nadal może ujawniać przeniesienia. CI niepotwierdzone.
