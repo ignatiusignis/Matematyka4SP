@@ -12,3 +12,6 @@ Zaakceptowano korekty zakresu i iteracyjny sposób rozwoju z bieżącą weryfika
 
 ## 0.1.0 — prototyp techniczny
 Dodano szkielet React, nawigację, ustawienia wyglądu, renderer bloków, przykładową lekcję dodawania, testy algorytmu i workflow na żądanie. Nie uruchomiono kompilacji ani testów przeglądarkowych. Istniejącej aplikacji działań pisemnych jeszcze nie zintegrowano. Brak pełnego audytu podstawy, generatorów, trzech poziomów, powtórek i zapisu postępów. Prototyp nie jest gotowy do pilotażu.
+
+## 0.2.0 — etap roboczy A
+Dodano WrittenGrid, model czterech działań, walidację zapisu, podświetlanie zależności i osobną pozycję demonstracyjną. Testy jednostkowe dodane, wynik CI niepotwierdzony. Układ dzielenia, pożyczanie, pola pomocnicze, zakresy, mechanizm zer, pełna dydaktyka i integracja starej aplikacji wymagają dalszej pracy. Nie jest to gotowa lekcja.
