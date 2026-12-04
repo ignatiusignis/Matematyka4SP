@@ -18,7 +18,7 @@ row('a',String(a));row('b','×'+String(b).padStart(width-1,' '));rule();
 if(digits.length===1){row('r',String(result),'digits',true,0,i=>['a'+i,'b'+(width-1),'h0-'+i]);}
 else{const parts=digits.map((d,j)=>String(a*d).padStart(width-j,' ')+' '.repeat(j));let carry=0;const h=Array(width).fill(' ');for(let i=width-1;i>0;i--){carry=Math.floor((parts.reduce((s,p)=>s+Number(p[i]),0)+carry)/10);if(carry&&i-1>=width-String(result).length)h[i-1]=String(carry);}row('sumh',h.join(''),'helpers',true);digits.forEach((d,j)=>row('p'+j+'-',String(a*d),'digits',true,j,i=>['a'+(i+j),'b'+(width-1-j),'h'+j+'-'+(i+j)]));rule();row('r',String(result),'digits',true,0,i=>digits.map((_,j)=>'p'+j+'-'+i).concat('sumh'+i));}
 }else{
-const ds=String(a);const q=String(result);row('r',q,'digits',true,0,i=>['a'+i]);rule();row('a',ds);row('b',': '+String(b));let rem=0;for(let j=0;j<ds.length;j++){const n=rem*10+Number(ds[j]),d=Math.floor(n/b);rem=n%b;if(j<ds.length-q.length)continue;const shift=ds.length-j-1;row('n'+j+'-',String(n),'digits',false,shift);row('p'+j+'-',String(d*b),'digits',true,shift);rule();row('m'+j+'-',String(rem),'digits',true,shift);}
+const ds=String(a);const q=String(result);row('r',q,'digits',true,0,i=>['a'+i]);rule();row('a',ds);row('b',': '+String(b));let rem=0;for(let j=0;j<ds.length;j++){const n=rem*10+Number(ds[j]),d=Math.floor(n/b);rem=n%b;if(j<ds.length-q.length)continue;const shift=ds.length-j-1;if(j>ds.length-q.length)row('n'+j+'-',String(n),'digits',true,shift);row('p'+j+'-',String(d*b),'digits',true,shift);rule();row('m'+j+'-',String(rem),'digits',true,shift);}
 }
 return {rows,expected,result};
 }
