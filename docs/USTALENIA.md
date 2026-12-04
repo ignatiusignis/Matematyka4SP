@@ -71,3 +71,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: system dziesiątkowy: pełna tabela 123 456 789, ukośne podpisy, delikatne ramki grup, wskazywanie pozycji cyfr. Roboczy zakres do dziewięciu cyfr.
 
 2026-12-04: przed systemem dziesiątkowym wprowadzenie liczb naturalnych; przyjęto konwencję z zerem.
+
+2026-12-04: nie wymuszać zadań, zastosowań ani kartkówek w czystej teorii; ćwiczenia mają cel i nie wymagają pojęć jeszcze niewprowadzonych. Wprowadzenie liczb naturalnych bez klasyfikowania ułamków i liczb ujemnych, bez kartkówki i liczenia krzeseł; pozostaje zapis kolejnych liczb.
