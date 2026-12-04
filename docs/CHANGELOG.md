@@ -38,3 +38,6 @@ Rozbudowano wizualizacje dodawania i nawigację umiejętności, poprawiono start
 
 ## 0.2.1
 Ujednolicono czcionkę działania poziomego, animacja ustawiania drugiego składnika, doprecyzowano zadanie do zeszytu. Kompilacja i testy urządzeń niepotwierdzone.
+
+## 0.2.2
+Animacja samej cyfry; cztery warianty zadania tekstowego do zeszytu z odpowiedzią na tym samym ekranie i przyciskiem Podobne zadanie. Testy niepotwierdzone.
