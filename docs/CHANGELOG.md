@@ -101,3 +101,6 @@ Przechwytywanie wskaźnika na stabilnym kontenerze zamiast przemieszczanego kafe
 
 ## 0.10.3
 Stałe strefy upuszczania, tolerancja granicy 12 px i margines upuszczenia 40 px, animacja niezależna od wykrywania pozycji. Dodano test regresji stref; CI i urządzenia do potwierdzenia.
+
+## 0.11.0
+Interaktywna oś liczbowa, skale od 1 do miliona, odczyt i zaznaczanie, brakujące liczby, kartkówka. Testy generatora i przyciągania do podziałki dodane. CI i iPad do potwierdzenia.
