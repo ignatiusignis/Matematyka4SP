@@ -67,3 +67,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: ukryć redundantny opis celu w czterech lekcjach działań pisemnych, zachować wymagania wstępne i cel w danych lekcji.
 
 2026-12-04: trening mieszany bez limitu, zadania praktyczne na końcu tematów, prototyp ukryty, kontrola i optymalizacja zatwierdzone.
+
+2026-12-04: system dziesiątkowy: pełna tabela 123 456 789, ukośne podpisy, delikatne ramki grup, wskazywanie pozycji cyfr. Roboczy zakres do dziewięciu cyfr.
