@@ -35,3 +35,6 @@ Dzielenie: usunięto powtórzenie początkowej części dzielnej pod działaniem
 Pierwsza iteracja lekcji dodawania: generatory bez przeniesień, z jednym i wieloma przeniesieniami, podobne zadanie, kartkówka 3 zadań. Kartkówka na razie jako ostatni etap lekcji, osobne menu i szczegółowy przegląd odpowiedzi do wykonania. Układ pól nadal może ujawniać przeniesienia. CI niepotwierdzone.
 
 Rozbudowano wizualizacje dodawania i nawigację umiejętności, poprawiono start zaznaczenia oraz dodano opcjonalną lokalizację błędu. Testy urządzeń i CI niepotwierdzone.
+
+## 0.2.1
+Ujednolicono czcionkę działania poziomego, animacja ustawiania drugiego składnika, doprecyzowano zadanie do zeszytu. Kompilacja i testy urządzeń niepotwierdzone.
