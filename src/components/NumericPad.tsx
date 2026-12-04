@@ -1,0 +1,3 @@
+export function NumericPad({onDigit,onDelete,onStrike,disabled=false}:{onDigit:(digit:string)=>void;onDelete:()=>void;onStrike?:()=>void;disabled?:boolean}){
+return <div className="numeric-pad" role="group" aria-label="Klawiatura numeryczna">{['1','2','3','4','5','6','7','8','9','0'].map(d=><button type="button" key={d} disabled={disabled} onClick={()=>onDigit(d)}>{d}</button>)}<button type="button" className="numeric-action" disabled={disabled} onClick={onDelete}>Usuń</button>{onStrike&&<button type="button" className="numeric-action" disabled={disabled} onClick={onStrike}>Skreśl</button>}</div>
+}
