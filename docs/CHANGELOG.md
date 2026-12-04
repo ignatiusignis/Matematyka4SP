@@ -50,3 +50,6 @@ Przypięty pasek nawigacji, pomijanie dokumentacji przy automatycznej publikacji
 
 ## 0.3.2
 Domyślna kratka odejmowania i pozostałych działań zgodna z kolejnością algorytmu. Publikacja i testy urządzeń do potwierdzenia.
+
+## 0.3.3
+Wspólna animowana demonstracja zapisu odejmowania i dodawania, prostsze instrukcje, obowiązkowa checklista zgodności. Animacja pożyczania i rozdzielenie jego etapów oraz pomoc w lokalizacji błędu w odejmowaniu pozostają do wykonania. Testy urządzeń niepotwierdzone.
