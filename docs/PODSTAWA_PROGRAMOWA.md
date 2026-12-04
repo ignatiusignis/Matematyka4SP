@@ -13,3 +13,6 @@ Projektuj moduły według konkretnych umiejętności klasy 4; łącz powiązane 
 
 ## 2026-12-04 — korekta zakresu działań pisemnych
 Według korekty nauczyciela w klasie 4 nie udostępniać dzielenia przez dzielnik dwucyfrowy ani dzielenia z usuwaniem końcowych zer; zachować te funkcje w planie klasy 5 i uwzględnić w architekturze wspólnego silnika. Mnożenie z końcowymi zerami pozostaje w klasie 4 (interpretacja korekty dotyczącej dzielenia, do potwierdzenia w razie wątpliwości). Pozostałe przypadki testowe z ustaleń klasy 4 pozostają aktualne. To roboczy zakres dydaktyczny nauczyciela, nie zakończony audyt podstawy programowej. Konkretne zakresy liczb ustalić podczas testów.
+
+## Przegląd 0.6.0
+Dz.U. 2026 poz. 378, s. 236, 247, 250: cele IV–VI obejmują obliczenia, analizę błędów i zastosowania; tradycyjne algorytmy nie są jedyną wymaganą metodą. Cztery lekcje wspierają te cele, lecz nie zastępują samodzielnych problemów i doświadczeń grupowych. Pełna mapa punktów szczegółowych i kontrola nowelizacji pozostają otwarte.
