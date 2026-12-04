@@ -92,3 +92,6 @@ Usunięto zbędny etap zeszytowy z zapisywania liczb, skorygowano indeks kartkó
 
 ## 0.10.0
 Porównywanie i porządkowanie liczb, demonstracja kolejnych cyfr, kafelki Pointer Events i alternatywa dotykowa/klawiaturowa. Testy matematyczne dodane; iPad, CI i pełna mapa podstawy do potwierdzenia.
+
+## 0.10.1
+Animacja znaku i rozsuwania kafelków, mniejsze przykłady porównywania. Testy interakcji na iPadzie i CI do potwierdzenia.
