@@ -85,3 +85,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: większa kratka znaku, animacja przeniesienia znaku, mniejsze przykłady z podpisami liczb, płynne wstawianie kafelka przy przeciąganiu; alternatywa zamiany dotykiem pozostaje.
 
 2026-12-04: zaakceptowano oś liczbową: budowa, odczyt, zaznaczanie dotykiem i przeciąganiem, skala, brakujące liczby, osie bez widocznego zera, kartkówka. Bez liczb ujemnych i wymuszonego zeszytu; bez automatycznej wartości punktu w ćwiczeniu.
+
+2026-12-04: dodano praktyczne odczyty skali: termometr bez temperatur ujemnych, miarka, wodowskaz (stan wody, nie głębokość). Przed kartkówką.
