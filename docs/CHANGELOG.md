@@ -56,3 +56,6 @@ Wspólna animowana demonstracja zapisu odejmowania i dodawania, prostsze instruk
 
 ## 0.3.4
 Pożyczanie rozbite na kolejne wymiany i obliczenia, większe cyfry pomocnicze, instrukcje skreślania. Testy urządzeń niepotwierdzone.
+
+## 0.4.0
+Mnożenie pisemne: animacja zapisu, kroki przeniesień i iloczynów częściowych, ćwiczenia, przesuwanie końcowych zer, zeszyt i kartkówka. Ograniczenia: pola nadal zależne od wyniku, kartkówka bez osobnego zadania z przesuwaniem zer, testy urządzeń niepotwierdzone.
