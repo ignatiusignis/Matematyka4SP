@@ -83,3 +83,6 @@ Uproszczono wprowadzenie liczb naturalnych: trzy demonstracje i zadanie kolejnyc
 
 ## 0.8.2
 Poprawki tabeli, puste pozycje wiodące, progresja wskazywania cyfr, licznik z czterema przyrostami, uproszczenie teorii zera. Testy CI i urządzeń do potwierdzenia.
+
+## 0.9.0
+Odczytywanie i zapisywanie liczb, demonstracje grup, progresja, zera, zeszyt i kartkówka. Testy konwertera i generatora. CI, urządzenia i pełna mapa podstawy do potwierdzenia.
