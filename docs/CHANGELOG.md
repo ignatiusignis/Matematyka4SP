@@ -110,3 +110,6 @@ Wyłączono zaznaczanie tekstu na osi, zapobieganie domyślnej akcji podczas prz
 
 ## 0.11.2
 Trzy praktyczne przyrządy SVG, losowe odczyty, zaznaczanie długości, test generatora. CI i urządzenia do potwierdzenia.
+
+## 0.12.0
+Liczby rzymskie 1–3999, przykłady zasad, klawiatura symboli, progresja, zastosowania tekstowe, kartkówka. Test wszystkich 3999 konwersji dodany; CI i urządzenia do potwierdzenia.
