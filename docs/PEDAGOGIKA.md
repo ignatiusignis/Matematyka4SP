@@ -25,3 +25,5 @@ Motto powyżej zatwierdzone przez właściciela 2026-12-03, do umieszczenia na s
 
 ## Działania pisemne
 Wyjaśniaj wartość pozycyjną, grupowanie i rozgrupowanie oraz sens iloczynów częściowych. Informacja zwrotna ma skłaniać do autokorekty; nie przypisuj uczniowi konkretnej przyczyny błędu bez wystarczających danych. Tryb nauki jest priorytetem, trening cyfrowy uzupełnia pracę w zeszycie. Proponowane podświetlanie powiązanych cyfr po wyborze pola wyniku wyłącznie w trybie nauki, bez zdradzania odpowiedzi; wycofywać pomoc przed samodzielnym sprawdzeniem.
+
+Nauczyciel wykorzystuje trening cyfrowy także jako krótkie utrwalenie na końcu zwykłej lekcji z podręcznikiem i zeszytem. Nauka i trening mają odpowiadać różnym sytuacjom, nie wymuszać ponownej teorii ani pracy papierowej w krótkim treningu. W klasie 4 wyjaśniaj terminy na konkretnych przykładach, nie zakładaj automatycznego rozpoznawania rzędów liczby.
