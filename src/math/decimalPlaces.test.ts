@@ -1,0 +1,1 @@
+import {expect,it} from 'vitest';import {digitAt,placeTask} from './decimalPlaces';it('all nine positions',()=>{for(let p=0;p<9;p++)expect(digitAt(123456789,p)).toBe(9-p)});it('zero and task bounds',()=>{expect(digitAt(40007,1)).toBe(0);for(let i=0;i<100;i++){const t=placeTask(9);expect(t.n).toBeLessThan(1e9);expect(t.p).toBeLessThan(String(t.n).length)}});
