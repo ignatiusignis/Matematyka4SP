@@ -74,3 +74,6 @@ Trening mieszany, ukryty prototyp, realistyczniejsze zadania, cache generatora d
 
 ## 0.7.0
 System dziesiątkowy: tabela pozycji, wartość cyfry, licznik, zero, wskazywanie cyfr, zadanie do zeszytu i kartkówka. Testy urządzeń i pełna mapa podstawy niepotwierdzone.
+
+## 0.8.0
+Wprowadzenie liczb naturalnych, liczenie, zero, nieskończoność, cyfry, rozpoznawanie, zeszyt i kartkówka. Testy urządzeń i CI do potwierdzenia.
