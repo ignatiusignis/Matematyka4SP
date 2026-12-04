@@ -14,3 +14,5 @@
 Tryby proponowane: Nauka, Zadania, Sprawdź się, Piaskownica tam gdzie uzasadniona. Sprawdziany docelowo papierowe; kartkówki cyfrowe opcjonalnie.
 
 - [ ] Każdy moduł ma jawne ograniczenia generatora dla klasy, wymagania wstępne i zakres podstawowy/rozszerzony. Wyzwania rozwijają rozumowanie, nie tylko wielkość liczb. Konkretne limity ustalić przed implementacją.
+
+- [ ] Działania pisemne: sprawdź domyślną aktywną kratkę przy nowym zadaniu, podobnym zadaniu i kartkówce; zgodna z kolejnością algorytmu, nie z kolejnością pól w DOM.
