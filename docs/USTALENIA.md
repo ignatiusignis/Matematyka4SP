@@ -57,3 +57,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: użytkownik wymaga pełnej zgodności kolejnych działań z dopracowanym dodawaniem, w szczególności animacji i języka klasy 4. Szczegółowa kontrola w STANDARDY.md.
 
 2026-12-04: pożyczanie wyjaśniać przez skreślenia i wymianę wartości, osobny krok każdej wymiany przez zero, większe cyfry pomocnicze. Mnożenie następne, pełna checklista obowiązuje.
+
+2026-12-04: mnożenie – zakres roboczy trzycyfrowa mnożna, jedno- i dwucyfrowy mnożnik, końcowe zera w obu czynnikach. Do testów nauczyciela.
