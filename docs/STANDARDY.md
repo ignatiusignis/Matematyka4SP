@@ -26,3 +26,5 @@ Przed nowym tematem przeczytaj kod PlaceValueDemo, AdditionPractice, grade4 i Wr
 - [ ] Jasne polecenie, właściwa pierwsza kratka, podobne zadania na każdym etapie ćwiczeń, autokorekta i opcjonalne wskazanie błędu bez wyniku.
 - [ ] Zadania do zeszytu z jawnym poleceniem zapisu pisemnego, treścią przy odpowiedzi i podobnymi zadaniami; dobrowolna kartkówka 3 zadania bez podpowiedzi.
 - [ ] Przypięta nawigacja i klawiatura, rezerwa przewijania, klawiatura fizyczna; sprawdź telefon/iPad i tryb ciemny. Raportuj każdą brakującą funkcję.
+
+- [ ] Wizualizacja ma widoczne małe kratki, jeśli polecenie odwołuje się do nich. Iloczyny częściowe mają schodek i brak kratek w przesuniętych pozycjach; strzałki przesuwania duże i opisane.
