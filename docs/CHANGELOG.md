@@ -122,3 +122,6 @@ Poprawki generatorów, miarka 1 cm, odstępy pola odpowiedzi, akceptacja grupowa
 
 ## 0.14.0
 Zaokrąglanie: oś, reguła połowy, sześć rzędów, praktyka, trzy zadania życiowe, kartkówka i trening mieszany. Testy brzegowe dodane, wyniki CI i urządzenia niepotwierdzone.
+
+## 0.14.1
+Jawne granice przedziału w demonstracjach wszystkich sześciu rzędów. Osobny komunikat dla dokładnej wielokrotności. CI do potwierdzenia.
