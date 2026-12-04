@@ -18,3 +18,5 @@ Dodano WrittenGrid, model czterech działań, walidację zapisu, podświetlanie 
 
 ## 0.2.0 — etap B (część 1)
 Wspólna klawiatura numeryczna i Usuń w prototypie WrittenExercise; pola jako przyciski zamiast input, obsługa cyfr i Backspace/Delete z klawiatury fizycznej przy fokusie w ćwiczeniu. Skreśl ma interfejs komponentu, ale nie jest jeszcze podłączone do modelu pożyczania. Stary blok Addition nadal wymaga migracji. Testy CI i urządzeń niepotwierdzone.
+
+Etap B2: przeniesiono model historii pożyczania ze starego subPlan/subValidHistory; zaznaczanie i skreślanie odjemnej, dwa stabilne rzędy pomocnicze, wpisy dwucyfrowe, cofanie skreślenia, walidacja historii. Test regresji 10000−987 dodany. CI i testy dotykowe niepotwierdzone.
