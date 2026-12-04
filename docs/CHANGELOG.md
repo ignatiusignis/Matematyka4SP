@@ -89,3 +89,6 @@ Odczytywanie i zapisywanie liczb, demonstracje grup, progresja, zera, zeszyt i k
 
 ## 0.9.1
 Usunięto zbędny etap zeszytowy z zapisywania liczb, skorygowano indeks kartkówki. Publikacja do potwierdzenia.
+
+## 0.10.0
+Porównywanie i porządkowanie liczb, demonstracja kolejnych cyfr, kafelki Pointer Events i alternatywa dotykowa/klawiaturowa. Testy matematyczne dodane; iPad, CI i pełna mapa podstawy do potwierdzenia.
