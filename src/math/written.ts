@@ -4,7 +4,7 @@ export interface WrittenModel {rows:GridRow[];expected:Record<string,string>;res
 export function written(op:Operation,a:number,b:number):WrittenModel{
 if(![a,b].every(n=>Number.isSafeInteger(n)&&n>=0&&n<=999999)||op==='sub'&&b>a||op==='div'&&(b<1||a%b!==0))throw new RangeError('Nieprawidłowe liczby');
 const result=op==='add'?a+b:op==='sub'?a-b:op==='mul'?a*b:a/b;
-const width=Math.max(String(a).length,String(b).length,String(result).length)+1;
+const width=Math.max(String(a).length,String(b).length,String(result).length,op==='div'?String(b).length+2:0)+1;
 const rows:GridRow[]=[],expected:Record<string,string>={};
 function row(id:string,s:string,kind:'digits'|'helpers'='digits',edit=false,shift=0,rel?:(i:number)=>string[]){const padded=s.padStart(width-shift,' ')+' '.repeat(shift);const cells:GridCell[]=Array.from(padded,(d,i)=>{const key=id+i;const editable=edit&&d!==' ';if(editable)expected[key]=d;return {id:key,digit:editable?'':d,editable,related:rel?.(i),label:id+', kolumna '+(width-i)};});rows.push({kind,cells});}
 const rule=()=>rows.push({kind:'rule',cells:[]});
