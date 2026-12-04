@@ -59,3 +59,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: pożyczanie wyjaśniać przez skreślenia i wymianę wartości, osobny krok każdej wymiany przez zero, większe cyfry pomocnicze. Mnożenie następne, pełna checklista obowiązuje.
 
 2026-12-04: mnożenie – zakres roboczy trzycyfrowa mnożna, jedno- i dwucyfrowy mnożnik, końcowe zera w obu czynnikach. Do testów nauczyciela.
+
+2026-12-04: schodek po pierwszym iloczynie, trzy odcinki: dół, lewo, dół; osobny krok nauki. Dzielenie kl.4 przez jedną cyfrę, bez reszty końcowej, także zero w ilorazie.
