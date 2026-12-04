@@ -113,3 +113,6 @@ Trzy praktyczne przyrządy SVG, losowe odczyty, zaznaczanie długości, test gen
 
 ## 0.12.0
 Liczby rzymskie 1–3999, przykłady zasad, klawiatura symboli, progresja, zastosowania tekstowe, kartkówka. Test wszystkich 3999 konwersji dodany; CI i urządzenia do potwierdzenia.
+
+## 0.12.1
+Osobny krok mnemotechniki, rozszerzone przykłady dodawania, kolorowy rozkład pozycyjny z przykładami zer. Publikacja i wygląd do potwierdzenia.
