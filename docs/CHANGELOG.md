@@ -15,3 +15,6 @@ Dodano szkielet React, nawigację, ustawienia wyglądu, renderer bloków, przyk�
 
 ## 0.2.0 — etap roboczy A
 Dodano WrittenGrid, model czterech działań, walidację zapisu, podświetlanie zależności i osobną pozycję demonstracyjną. Testy jednostkowe dodane, wynik CI niepotwierdzony. Układ dzielenia, pożyczanie, pola pomocnicze, zakresy, mechanizm zer, pełna dydaktyka i integracja starej aplikacji wymagają dalszej pracy. Nie jest to gotowa lekcja.
+
+## 0.2.0 — etap B (część 1)
+Wspólna klawiatura numeryczna i Usuń w prototypie WrittenExercise; pola jako przyciski zamiast input, obsługa cyfr i Backspace/Delete z klawiatury fizycznej przy fokusie w ćwiczeniu. Skreśl ma interfejs komponentu, ale nie jest jeszcze podłączone do modelu pożyczania. Stary blok Addition nadal wymaga migracji. Testy CI i urządzeń niepotwierdzone.
