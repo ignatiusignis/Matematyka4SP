@@ -25,3 +25,5 @@ Etap B2: przeniesiono model historii pożyczania ze starego subPlan/subValidHist
 Lazy loading KaTeX (wraz z CSS), Addition i WrittenExercise; memoizacja modelu działania i renderowania wzoru; Set dla podświetleń. Cache pobrań npm w obu workflow, raport rozmiaru dist, zachowane testy przed publikacją. Brak package-lock.json; pozostawiono npm install, nie npm ci. Brak pomiaru porównawczego i potwierdzenia CI na moment zapisu. Bez zmian dydaktycznych.
 
 Poprawiono cofanie skreślenia, kolejność rzędów przeniesień, usunięto przeniesienia poza mnożną i złagodzono podświetlenie. Test regresji układu dodany; CI niepotwierdzone. Pola pomocnicze nadal wymagają uniezależnienia od wyniku.
+
+Przypięta klawiatura w WrittenExercise, odstęp na przewijanie, safe-area iPad/iPhone, układ 5/10 kolumn, fizyczna klawiatura i nawigacja strzałkami. Niepotwierdzone testy przeglądarkowe i publikacja; stary Addition nadal wymaga migracji.
