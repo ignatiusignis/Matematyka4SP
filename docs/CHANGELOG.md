@@ -27,3 +27,5 @@ Lazy loading KaTeX (wraz z CSS), Addition i WrittenExercise; memoizacja modelu d
 Poprawiono cofanie skreślenia, kolejność rzędów przeniesień, usunięto przeniesienia poza mnożną i złagodzono podświetlenie. Test regresji układu dodany; CI niepotwierdzone. Pola pomocnicze nadal wymagają uniezależnienia od wyniku.
 
 Przypięta klawiatura w WrittenExercise, odstęp na przewijanie, safe-area iPad/iPhone, układ 5/10 kolumn, fizyczna klawiatura i nawigacja strzałkami. Niepotwierdzone testy przeglądarkowe i publikacja; stary Addition nadal wymaga migracji.
+
+Przeniesiono nawigację etapów nad ćwiczenie. ResizeObserver mierzy wysokość klawiatury i rezerwuje odpowiedni odstęp z zapasem 16 px. Testy urządzeń i publikacja niepotwierdzone.
