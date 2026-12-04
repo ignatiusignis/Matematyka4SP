@@ -20,3 +20,5 @@ Rozwój iteracyjny równolegle z nauczaniem klasy 4. Po ustaleniu architektury i
 Etap B rozpoczęty: klawiatura wspólnego prototypu dodana; następnie migracja Addition, pola pomocnicze niezależne od wyniku, modele pożyczania i dzielenia oraz Skreśl.
 
 Optymalizacja wstępna 0.2.0: podział modułów na żądanie, cache npm, raport rozmiaru. Do wykonania: lockfile, pomiar wydajności i testy urządzeń, dalsze poprawki algorytmów.
+
+0.6.0: pierwszy dział funkcjonalnie rozbudowany o trening mieszany; przed uznaniem za ukończony potwierdzić CI, testy urządzeń, pozostałe odstępstwa i pełną mapę wymagań.
