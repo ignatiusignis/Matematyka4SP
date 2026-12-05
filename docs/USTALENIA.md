@@ -109,3 +109,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: ZATWIERDZONA korekta kolejności o więcej/o mniej: demonstracja przed manipulacją klockami, następnie zadanie liczbowe. Inne liczby w pierwszym ćwiczeniu niż w demonstracji, maks. 10 klocków. Zastępuje wcześniejszą kolejność, dla stopniowego wycofywania wsparcia.
 
 2026-12-05: porównywanie różnicowe zaakceptowane po wykluczeniu różnicy 1 z generatorów, także klocków i kartkówek.
+
+2026-12-05: zaakceptowany zakres mnożenia w pamięci: sens, nazwy, przemienność, łączność, 0 i 1, rozkład, praktyka, kartkówka. Robocze zakresy 2–9, rozkład liczby dwucyfrowej; mnożenie przez 10/100/1000 osobno z dzieleniem. Kwadraty i sześciany następne.
