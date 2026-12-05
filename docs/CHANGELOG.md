@@ -170,3 +170,6 @@ Model WebGL Three.js z pełnymi ścianami, suwaki i obrót dotykowy, korekta ję
 
 ## 0.18.2
 Doprecyzowanie potęg, diagram, klawiatura ekranowa, zapis potęg, zadania praktyczne i kwadraty do 10. CI i testy urządzeń do potwierdzenia.
+
+## 0.19.0
+Dzielenie w pamięci, manipulacja klockami, przesuwanie cyfr, rozkład etapowy, zadania praktyczne i kartkówka. Dodano testy generatorów; CI i urządzenia do potwierdzenia.
