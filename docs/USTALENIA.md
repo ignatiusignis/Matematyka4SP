@@ -101,3 +101,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: dział 2 iteracyjnie, kwadraty i sześciany po mnożeniu; kwadrat z klocków, przewidywanie liczby klocków przed dołożeniem warstwy, następnie zapis potęgi. Dodawanie i odejmowanie w pamięci: różne strategie bez narzucania jednej.
 
 2026-12-05: ZATWIERDZONE wspólna ramka treści lekcji, osiem spokojnych kolorów z ciemnymi odpowiednikami, kremowy domyślny; lokalny zapis rozmiaru tekstu, trybu i koloru bez konta.
+
+2026-12-05: ODŁOŻONE ePanIgnacy jako opcjonalny pomocnik naprowadzający, na koniec projektu; szczegóły w ROADMAP. Temat porównywania różnicowego: robocze trzy typy pytań, paski klocków, praktyka i kartkówka.
