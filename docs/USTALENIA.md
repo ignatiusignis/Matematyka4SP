@@ -117,3 +117,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: doprecyzowanie sumy klocków i polecenia przemienności; trzy różne czynniki >1, para łatwa początkowo rozdzielona; animacja zamiany; podpisy iloczynów nad częściami prostokąta; samodzielny rozkład, iloczyny częściowe, suma, potem zadanie bez wsparcia.
 
 2026-12-05: ZATWIERDZONA zmiana kolejności: 0/1, mnożenie przez 10/100/1000 i liczby zakończone zerami przed łącznością i rozkładem; dzielenie przez potęgi dziesięciu pozostaje później. Wyjaśnienie wartości pozycyjnej przed regułą zer.
+
+2026-12-05: przesuwanie cyfr w lewo o liczbę zer, nieruchome kratki, osobne uzupełnienie zer; uproszczony iloczyn w łączności w dużych kratkach; zachować iloczyny częściowe w końcowym zapisie rozkładu.
