@@ -215,3 +215,5 @@ Połączenie umiejętności i automatyczna odpowiedź końcowa. CI do potwierdze
 
 
 Audyt 0.23.4: CI 47542190655: 53/53 testów, build i deploy poprawne, dist 2.4 MB. Dodano regresję działu 2 i wycofanie wskazówek; nowe CI niepotwierdzone. Bez pomiarów urządzeń.
+
+2026-12-05: 0.24.0 – trening mieszany działu 2, 15 etapów, istniejące generatory i dwa zadania do zeszytu, bez rozbudowy bazy tekstowej.
