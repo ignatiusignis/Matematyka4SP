@@ -115,3 +115,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zatwierdzone kino jako wyjaśnienie rzędów, jawne przejście dodawanie→mnożenie, obrót 90°, uzupełnianie czynnika, łuk 4–25 przed zamianą 7 i 25, bez nawiasów i kratek w łączności, samodzielna zamiana czynników przed wynikiem, osobne ekrany 1 i 0, rozkład 4×13, globalne rozróżnienie etapu i kroku.
 
 2026-12-05: doprecyzowanie sumy klocków i polecenia przemienności; trzy różne czynniki >1, para łatwa początkowo rozdzielona; animacja zamiany; podpisy iloczynów nad częściami prostokąta; samodzielny rozkład, iloczyny częściowe, suma, potem zadanie bez wsparcia.
+
+2026-12-05: ZATWIERDZONA zmiana kolejności: 0/1, mnożenie przez 10/100/1000 i liczby zakończone zerami przed łącznością i rozkładem; dzielenie przez potęgi dziesięciu pozostaje później. Wyjaśnienie wartości pozycyjnej przed regułą zer.
