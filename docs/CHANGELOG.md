@@ -158,3 +158,6 @@ Doprecyzowano demonstracje, generator łączności, animację kafelków i ćwicz
 
 ## 0.17.3
 Dodano mnożenie przez 10/100/1000 i pełne dziesiątki, setki, tysiące, demonstracje i generatory; zmieniono kolejność umiejętności. Kartkówka obejmuje nowe umiejętności i rozkład. CI i urządzenia do potwierdzenia.
+
+## 0.17.4
+Animacja przesunięcia cyfr, czytelniejszy iloczyn po grupowaniu, zachowane wyniki częściowe. Testy wizualne i CI do potwierdzenia.
