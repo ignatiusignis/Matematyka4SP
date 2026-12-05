@@ -206,3 +206,6 @@ Przebudowa menu tematów i analizy zadań tekstowych. Testy wizualne i CI do pot
 
 ## 0.23.2
 Uproszczenie analizy tekstu, automatyczny zapis danych i szukanych, brakujące dane tylko informacyjnie. Testy do potwierdzenia.
+
+## 0.23.3
+Planowanie z opisami, samodzielne wyniki częściowe, skrócone dane i szukane. CI i wygląd do potwierdzenia.
