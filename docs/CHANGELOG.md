@@ -137,3 +137,6 @@ Wspólny panel treści, osiem palet jasnych i ciemnych, lokalne preferencje wygl
 
 ## 0.16.0
 Porównywanie różnicowe, cztery demonstracje, trzy typy zadań, zastosowania i kartkówka. Dodano test generatora; CI i urządzenia do potwierdzenia. ePanIgnacy zapisany jako funkcja odłożona.
+
+## 0.16.1
+Kompaktowa paleta kolorów, dwa ćwiczenia manipulacji klockami przed demonstracjami, doprecyzowanie pytań. Testy publikacji i urządzeń do potwierdzenia.
