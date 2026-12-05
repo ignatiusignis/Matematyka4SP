@@ -134,3 +134,6 @@ Dodawanie i odejmowanie w pamięci, sześć strategii, nazwy elementów, zadania
 
 ## 0.15.1
 Wspólny panel treści, osiem palet jasnych i ciemnych, lokalne preferencje wyglądu z walidacją i obsługą niedostępnego storage. Obliczony kontrast podstawowego tekstu 10.66–13.57:1; testy jednostkowe dodane. Kontrast wszystkich diagramów i testy urządzeń pozostają do sprawdzenia.
+
+## 0.16.0
+Porównywanie różnicowe, cztery demonstracje, trzy typy zadań, zastosowania i kartkówka. Dodano test generatora; CI i urządzenia do potwierdzenia. ePanIgnacy zapisany jako funkcja odłożona.
