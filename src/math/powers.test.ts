@@ -1,0 +1,1 @@
+import {it,expect} from 'vitest';import {cubeCount,powerTask} from './powers';it('counts layers and powers',()=>{for(let n=2;n<=5;n++){expect(cubeCount(n,1)).toBe(n**2);expect(cubeCount(n,n)).toBe(n**3)}for(const e of [2,3] as const)for(const r of [0,.999999]){const t=powerTask(e,()=>r);expect(t.n).toBe(r===0?2:5);expect(t.answer).toBe(t.n**e)}});
