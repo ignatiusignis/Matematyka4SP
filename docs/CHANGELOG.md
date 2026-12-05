@@ -176,3 +176,6 @@ Dzielenie w pamięci, manipulacja klockami, przesuwanie cyfr, rozkład etapowy, 
 
 ## 0.19.1
 Poprawki dzielenia po testach nauczyciela; animacja klocków, grupowanie, rozdzielenie generatorów, końcowe zera, narastający zapis. Testy regresji dodane; publikacja i urządzenia do potwierdzenia.
+
+## 0.19.2
+Stabilny układ ćwiczeń grupowania, dwa pudełka początkowe, animacja rozdzielania dziesiątek, korekta językowa.
