@@ -105,3 +105,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: ODŁOŻONE ePanIgnacy jako opcjonalny pomocnik naprowadzający, na koniec projektu; szczegóły w ROADMAP. Temat porównywania różnicowego: robocze trzy typy pytań, paski klocków, praktyka i kartkówka.
 
 2026-12-05: paleta rozwijana wyłącznie z próbkami kolorów, dostępne nazwy dla czytników; przed demonstracjami o więcej/o mniej ćwiczenie manipulacji klockami, maks. 10 na pasek, zachować dotychczasowe przykłady.
+
+2026-12-05: ZATWIERDZONA korekta kolejności o więcej/o mniej: demonstracja przed manipulacją klockami, następnie zadanie liczbowe. Inne liczby w pierwszym ćwiczeniu niż w demonstracji, maks. 10 klocków. Zastępuje wcześniejszą kolejność, dla stopniowego wycofywania wsparcia.
