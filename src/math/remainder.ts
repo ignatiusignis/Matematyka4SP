@@ -1,0 +1,1 @@
+export function task(i=0,visual=false){const b=2+Math.floor(Math.random()*(visual?3:8)),q=(visual?2:0)+Math.floor(Math.random()*(visual?2:11)),r=i%4===3&&!visual?0:1+Math.floor(Math.random()*(b-1));return {a:b*q+r,b,q,r}} export function valid(a:number,b:number,q:number,r:number){return b>0&&Number.isInteger(q)&&Number.isInteger(r)&&q>=0&&r>=0&&r<b&&a===b*q+r}
