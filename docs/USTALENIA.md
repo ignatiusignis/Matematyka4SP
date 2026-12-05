@@ -111,3 +111,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: porównywanie różnicowe zaakceptowane po wykluczeniu różnicy 1 z generatorów, także klocków i kartkówek.
 
 2026-12-05: zaakceptowany zakres mnożenia w pamięci: sens, nazwy, przemienność, łączność, 0 i 1, rozkład, praktyka, kartkówka. Robocze zakresy 2–9, rozkład liczby dwucyfrowej; mnożenie przez 10/100/1000 osobno z dzieleniem. Kwadraty i sześciany następne.
+
+2026-12-05: zatwierdzone kino jako wyjaśnienie rzędów, jawne przejście dodawanie→mnożenie, obrót 90°, uzupełnianie czynnika, łuk 4–25 przed zamianą 7 i 25, bez nawiasów i kratek w łączności, samodzielna zamiana czynników przed wynikiem, osobne ekrany 1 i 0, rozkład 4×13, globalne rozróżnienie etapu i kroku.
