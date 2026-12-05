@@ -135,3 +135,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: dzielenie 0.19.2 zaakceptowane wizualnie przez nauczyciela. Zatwierdzona nazwa „Ile razy więcej, ile razy mniej”, demonstracja, manipulacja, samodzielne zadania i porównanie z o ile. Robocze zakresy generatorów do weryfikacji.
 
 2026-12-05: symetryczne podpisy przycisków klocków i grup, wyjaśnienie celu grupowania, pogrubienie zwrotów o/razy więcej/mniej, osobny przykład porównania mniej.
+
+2026-12-05: w ćwiczeniach porównań zapis dwóch liczb i samodzielny wybór znaku przed wynikiem; w kartkówce ocena obu bez bieżącej informacji. Odmiana klocków zależna od liczby. Wyjaśnienia bezpośrednio pod właściwymi paskami.
