@@ -129,3 +129,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zaakceptowano dzielenie w pamięci: dwa znaczenia dzielenia, nazwy, odwrotność mnożenia, 1 i zero, potęgi dziesięciu, końcowe zera w dzielnej, rozkład, praktyka i kartkówka. Wyłącznie ilorazy naturalne; rozkład dopuszcza różne poprawne pary.
 
 2026-12-05: zaakceptowano animowane rozdzielanie, sterowanie przy pudełkach, widoczne działanie, osobny generator zera, stopniowanie końcowych zer i metodę zasłaniania z uzasadnieniem pozycyjnym. Zachowywać wcześniejsze działania w kolejnych krokach demonstracji.
+
+2026-12-05: stałe wymiary pól na klocki w obrębie zadania, start od dwóch pudełek z możliwością dodawania i usuwania ostatniego pustego, animowane rozdzielanie dziesiątek do sześciu grup.
