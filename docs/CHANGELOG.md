@@ -146,3 +146,6 @@ Zamiana kolejności demonstracji i manipulacji w obu umiejętnościach; pierwsze
 
 ## 0.16.3
 Minimalna losowana różnica 2 w zadaniach liczbowych i klockach; dodano test regresji generatora liczbowego. CI do potwierdzenia.
+
+## 0.17.0
+Mnożenie w pamięci, pięć demonstracji, budowanie prostokąta, trening i kartkówka. Dodano testy generatora i granic. CI, urządzenia oraz pełne mapowanie podstawy do potwierdzenia.
