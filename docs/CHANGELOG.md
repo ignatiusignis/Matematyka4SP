@@ -161,3 +161,6 @@ Dodano mnożenie przez 10/100/1000 i pełne dziesiątki, setki, tysiące, demons
 
 ## 0.17.4
 Animacja przesunięcia cyfr, czytelniejszy iloczyn po grupowaniu, zachowane wyniki częściowe. Testy wizualne i CI do potwierdzenia.
+
+## 0.18.0
+Kwadraty i sześciany; przestrzenny model z projekcją SVG i obrotem, animacja warstw, zadania i kartkówka. Bez dodatkowej biblioteki 3D. Testy CI i urządzeń do potwierdzenia.
