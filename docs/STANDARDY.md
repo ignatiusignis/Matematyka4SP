@@ -30,3 +30,5 @@ Przed nowym tematem przeczytaj kod PlaceValueDemo, AdditionPractice, grade4 i Wr
 - [ ] Wizualizacja ma widoczne małe kratki, jeśli polecenie odwołuje się do nich. Iloczyny częściowe mają schodek i brak kratek w przesuniętych pozycjach; strzałki przesuwania duże i opisane.
 
 - [ ] Poza działaniami pisemnymi dobieraj ćwiczenia, kartkówki i zastosowania do rzeczywistego celu; nie wymuszaj ich w teorii. Nie wymagaj pojęć jeszcze niewprowadzonych.
+
+- [ ] Wszystkie lekcje korzystają ze wspólnego panelu; kontrast podstawowego tekstu na każdym tle >=4.5:1, sprawdzić także kolory diagramów i kratek, klawiaturę, druk i trwałość ustawień lokalnych.
