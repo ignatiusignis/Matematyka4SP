@@ -149,3 +149,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zaakceptowano jednolitą numerowaną listę tematów we wszystkich działach; zadania tekstowe: ciągły tekst, stopniowe zaznaczanie, różne kolory danych i szukanych, pytania na końcu, otwarte odpowiedzi o brakujących danych, zapis danych i szukanych przed działaniami. Odpowiedzi opisowe do samokontroli.
 
 2026-12-05: brakujące dane tylko jako informacja z przykładem, bez treningu; w planowaniu i pełnym rozwiązaniu zaznaczanie danych i pytania z automatycznym wypisaniem, bez przepisywania.
+
+2026-12-05: planowanie z wyjaśnieniem celu każdego działania i pierwszą grafiką; pełne rozwiązanie bez podpowiedzi planu; uczeń wpisuje działanie i osobno wynik; skrócone dane i szukane.
