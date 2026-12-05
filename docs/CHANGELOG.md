@@ -155,3 +155,6 @@ Poprawki dydaktyczne mnożenia i globalnego licznika etapów. Przeciąganie zami
 
 ## 0.17.2
 Doprecyzowano demonstracje, generator łączności, animację kafelków i ćwiczenie rozkładu z walidacją etapową. Dodano test generatora. CI i testy dotykowe do potwierdzenia.
+
+## 0.17.3
+Dodano mnożenie przez 10/100/1000 i pełne dziesiątki, setki, tysiące, demonstracje i generatory; zmieniono kolejność umiejętności. Kartkówka obejmuje nowe umiejętności i rozkład. CI i urządzenia do potwierdzenia.
