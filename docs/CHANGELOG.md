@@ -203,3 +203,6 @@ Zadania tekstowe: pięć umiejętności, demonstracje i ćwiczenia z ręcznej ba
 
 ## 0.23.1
 Przebudowa menu tematów i analizy zadań tekstowych. Testy wizualne i CI do potwierdzenia.
+
+## 0.23.2
+Uproszczenie analizy tekstu, automatyczny zapis danych i szukanych, brakujące dane tylko informacyjnie. Testy do potwierdzenia.
