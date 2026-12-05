@@ -182,3 +182,6 @@ Stabilny układ ćwiczeń grupowania, dwa pudełka początkowe, animacja rozdzie
 
 ## 0.20.0
 Ile razy więcej, ile razy mniej: paski klocków, trzy typy porównań, rozróżnianie o ile/ile razy, praktyka i kartkówka. Dodano test generatora; wykonanie CI i testy urządzeń niepotwierdzone.
+
+## 0.20.1
+Czytelniejsze polecenia grupowania, symetryczne przyciski, wyróżnienie zwrotów porównawczych, demonstracja o mniej i razy mniej.
