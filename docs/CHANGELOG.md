@@ -143,3 +143,6 @@ Kompaktowa paleta kolorów, dwa ćwiczenia manipulacji klockami przed demonstrac
 
 ## 0.16.2
 Zamiana kolejności demonstracji i manipulacji w obu umiejętnościach; pierwsze ćwiczenia 4+2 i 9−2 zamiast powtarzania demonstracji. CI i test przeglądarkowy do potwierdzenia.
+
+## 0.16.3
+Minimalna losowana różnica 2 w zadaniach liczbowych i klockach; dodano test regresji generatora liczbowego. CI do potwierdzenia.
