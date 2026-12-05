@@ -167,3 +167,6 @@ Kwadraty i sześciany; przestrzenny model z projekcją SVG i obrotem, animacja w
 
 ## 0.18.1
 Model WebGL Three.js z pełnymi ścianami, suwaki i obrót dotykowy, korekta języka. Brak WebGL sygnalizowany tekstem; CI i testy wizualne do potwierdzenia.
+
+## 0.18.2
+Doprecyzowanie potęg, diagram, klawiatura ekranowa, zapis potęg, zadania praktyczne i kwadraty do 10. CI i testy urządzeń do potwierdzenia.
