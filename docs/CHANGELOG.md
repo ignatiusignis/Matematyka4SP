@@ -140,3 +140,6 @@ Porównywanie różnicowe, cztery demonstracje, trzy typy zadań, zastosowania i
 
 ## 0.16.1
 Kompaktowa paleta kolorów, dwa ćwiczenia manipulacji klockami przed demonstracjami, doprecyzowanie pytań. Testy publikacji i urządzeń do potwierdzenia.
+
+## 0.16.2
+Zamiana kolejności demonstracji i manipulacji w obu umiejętnościach; pierwsze ćwiczenia 4+2 i 9−2 zamiast powtarzania demonstracji. CI i test przeglądarkowy do potwierdzenia.
