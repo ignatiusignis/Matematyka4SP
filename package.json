@@ -1,6 +1,6 @@
 {
   "name": "matematyka4sp",
-  "version": "0.18.0",
+  "version": "0.18.1",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,7 +11,8 @@
   "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "katex": "^0.16.22"
+    "katex": "^0.16.22",
+    "three": "^0.180.0"
   },
   "devDependencies": {
     "typescript": "^5.8.3",
@@ -19,6 +20,7 @@
     "vitest": "^3.2.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "@types/katex": "^0.16.7"
+    "@types/katex": "^0.16.7",
+    "@types/three": "^0.180.0"
   }
 }
