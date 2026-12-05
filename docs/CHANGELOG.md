@@ -200,3 +200,6 @@ Doprecyzowano komunikaty kolejności, uproszczono mnożenie w przykładach i gen
 
 ## 0.23.0
 Zadania tekstowe: pięć umiejętności, demonstracje i ćwiczenia z ręcznej bazy. Weryfikacja UI i CI oczekuje.
+
+## 0.23.1
+Przebudowa menu tematów i analizy zadań tekstowych. Testy wizualne i CI do potwierdzenia.
