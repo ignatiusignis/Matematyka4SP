@@ -145,3 +145,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: kolejność działań: jawnie wyjaśnić pierwszeństwo także wewnątrz nawiasów; od lewej wyłącznie równorzędne działania. Mnożenie w generatorze ograniczone do tabliczki 10×10, aby ćwiczyć kolejność, nie trudne rachunki.
 
 2026-12-05: zaakceptowano pięć umiejętności analizy zadań tekstowych, ręczna baza zamiast generatora, dane i szukane, zbędne i brakujące informacje, plan, pełne rozwiązanie w zeszycie. Pierwsza wersja do testów.
+
+2026-12-05: zaakceptowano jednolitą numerowaną listę tematów we wszystkich działach; zadania tekstowe: ciągły tekst, stopniowe zaznaczanie, różne kolory danych i szukanych, pytania na końcu, otwarte odpowiedzi o brakujących danych, zapis danych i szukanych przed działaniami. Odpowiedzi opisowe do samokontroli.
