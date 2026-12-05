@@ -137,3 +137,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: symetryczne podpisy przycisków klocków i grup, wyjaśnienie celu grupowania, pogrubienie zwrotów o/razy więcej/mniej, osobny przykład porównania mniej.
 
 2026-12-05: w ćwiczeniach porównań zapis dwóch liczb i samodzielny wybór znaku przed wynikiem; w kartkówce ocena obu bez bieżącej informacji. Odmiana klocków zależna od liczby. Wyjaśnienia bezpośrednio pod właściwymi paskami.
+
+2026-12-05: ZATWIERDZONA zmiana wcześniejszej decyzji o odłożeniu dzielenia z resztą: osobny temat klasy 4 po dzieleniu w pamięci, przed porównaniem ilorazowym. Klocki, reszta mniejsza od dzielnika, sprawdzanie, praktyka i kartkówka. Dzielenie pisemne z resztą nadal odłożone. Zakres generatora roboczy.
