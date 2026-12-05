@@ -149,3 +149,6 @@ Minimalna losowana różnica 2 w zadaniach liczbowych i klockach; dodano test re
 
 ## 0.17.0
 Mnożenie w pamięci, pięć demonstracji, budowanie prostokąta, trening i kartkówka. Dodano testy generatora i granic. CI, urządzenia oraz pełne mapowanie podstawy do potwierdzenia.
+
+## 0.17.1
+Poprawki dydaktyczne mnożenia i globalnego licznika etapów. Przeciąganie zamienia czynniki po upuszczeniu; alternatywa dwóch dotknięć. CI i testy urządzeń do potwierdzenia.
