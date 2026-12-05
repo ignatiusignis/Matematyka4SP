@@ -121,3 +121,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: przesuwanie cyfr w lewo o liczbę zer, nieruchome kratki, osobne uzupełnienie zer; uproszczony iloczyn w łączności w dużych kratkach; zachować iloczyny częściowe w końcowym zapisie rozkładu.
 
 2026-12-05: kwadraty i sześciany od początku przestrzenne, domyślnie 4, wybór 2–5, obrót, przewidywanie liczby przed dołożeniem warstwy, animacja, podstawa i wykładnik, trening bez wizualizacji.
+
+2026-12-05: zatwierdzono Three.js zamiast projekcji SVG, obrót myszką/dotykiem i zsynchronizowane suwaki poziomy −180…180, pionowy −90…90, widok 35/35, większy model.
