@@ -103,3 +103,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: ZATWIERDZONE wspólna ramka treści lekcji, osiem spokojnych kolorów z ciemnymi odpowiednikami, kremowy domyślny; lokalny zapis rozmiaru tekstu, trybu i koloru bez konta.
 
 2026-12-05: ODŁOŻONE ePanIgnacy jako opcjonalny pomocnik naprowadzający, na koniec projektu; szczegóły w ROADMAP. Temat porównywania różnicowego: robocze trzy typy pytań, paski klocków, praktyka i kartkówka.
+
+2026-12-05: paleta rozwijana wyłącznie z próbkami kolorów, dostępne nazwy dla czytników; przed demonstracjami o więcej/o mniej ćwiczenie manipulacji klockami, maks. 10 na pasek, zachować dotychczasowe przykłady.
