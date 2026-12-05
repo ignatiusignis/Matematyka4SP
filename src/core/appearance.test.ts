@@ -1,0 +1,4 @@
+import {it,expect} from 'vitest';import {parseAppearance,defaults,palettes} from './appearance';
+it('validates stored preferences',()=>{expect(parseAppearance(null)).toEqual(defaults);expect(parseAppearance('{')).toEqual(defaults);expect(parseAppearance('{"dark":true,"size":24,"tone":"mint"}')).toEqual({dark:true,size:24,tone:'mint'});expect(parseAppearance('{"dark":"yes","size":100,"tone":"bad"}')).toEqual({...defaults,size:26})});
+function lum(h:string){const a=h.slice(1).match(/../g)!.map(x=>parseInt(x,16)/255).map(x=>x<=.04045?x/12.92:((x+.055)/1.055)**2.4);return a[0]*.2126+a[1]*.7152+a[2]*.0722}
+it('all panel text combinations exceed WCAG AA',()=>{for(const p of palettes)for(const [bg,fg] of [[p[2],'#20303b'],[p[3],'#eef3f6']])expect((Math.max(lum(bg),lum(fg))+.05)/(Math.min(lum(bg),lum(fg))+.05)).toBeGreaterThanOrEqual(4.5)});
