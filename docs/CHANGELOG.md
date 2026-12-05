@@ -209,3 +209,6 @@ Uproszczenie analizy tekstu, automatyczny zapis danych i szukanych, brakujące d
 
 ## 0.23.3
 Planowanie z opisami, samodzielne wyniki częściowe, skrócone dane i szukane. CI i wygląd do potwierdzenia.
+
+## 0.23.4
+Połączenie umiejętności i automatyczna odpowiedź końcowa. CI do potwierdzenia.
