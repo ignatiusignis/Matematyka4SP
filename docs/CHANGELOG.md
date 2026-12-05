@@ -173,3 +173,6 @@ Doprecyzowanie potęg, diagram, klawiatura ekranowa, zapis potęg, zadania prakt
 
 ## 0.19.0
 Dzielenie w pamięci, manipulacja klockami, przesuwanie cyfr, rozkład etapowy, zadania praktyczne i kartkówka. Dodano testy generatorów; CI i urządzenia do potwierdzenia.
+
+## 0.19.1
+Poprawki dzielenia po testach nauczyciela; animacja klocków, grupowanie, rozdzielenie generatorów, końcowe zera, narastający zapis. Testy regresji dodane; publikacja i urządzenia do potwierdzenia.
