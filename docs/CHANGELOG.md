@@ -191,3 +191,6 @@ Zapis działania przed wynikiem, odmiana klocków, wyjaśnienia pod właściwymi
 
 ## 0.21.0
 Dzielenie z resztą w pamięci, animacja, grupowanie, sprawdzanie, zastosowania i kartkówka. Dodano testy jednostkowe; CI i urządzenia do potwierdzenia.
+
+## 0.22.0
+Kolejność działań, drabina, wybór działania, kolejne przekształcenia, trening i kartkówka. Poprawki reszty. Testy dodane, CI niepotwierdzone.
