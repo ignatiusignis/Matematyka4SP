@@ -155,3 +155,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: połączono planowanie i pełne rozwiązanie w jedną umiejętność; po poprawnych obliczeniach automatycznie wyświetlić odpowiedź pełnym zdaniem, bez pola opisowego.
 
 2026-12-05: pozostawić małą bazę zadań tekstowych, wycofać wskazówki po pierwszym ćwiczeniu; osobny zbiór zadań w przyszłości.
+
+2026-12-05: 0.24.0 – trening mieszany działu 2, 15 etapów, istniejące generatory i dwa zadania do zeszytu, bez rozbudowy bazy tekstowej.
