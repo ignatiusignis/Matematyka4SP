@@ -128,3 +128,6 @@ Jawne granice przedziału w demonstracjach wszystkich sześciu rzędów. Osobny 
 
 ### Kontrola 0.14.1
 GitHub Actions 47426734167: npm install, npm test, npm run build, pomiar rozmiaru i deploy zakończone sukcesem (commit a902dc61fc884f7ec061321101ff7ba0160f954b). Przegląd kodu: sześć rzędów zaokrąglania, granice i połowa poprawne, 16 etapów treningu mieszanego, poprawki generatorów i miarki obecne. Generator zaokrąglania ma niższe maksima dla małych rzędów (np. 999999 dla dziesiątek), kartkówka obejmuje tylko trzy pierwsze rzędy. Trzy ścieżki trudności i powtórki odroczone nadal otwarte. Brak niezależnych testów przeglądarkowych/iPad, pomiarów czasu działania i pełnego audytu IV–VI. Dział 1 kandydat do pilotażu, nie certyfikat pełnej zgodności kursu.
+
+## 0.15.0
+Dodawanie i odejmowanie w pamięci, sześć strategii, nazwy elementów, zadania praktyczne i kartkówka. Test generatora dodany; CI i urządzenia do potwierdzenia.
