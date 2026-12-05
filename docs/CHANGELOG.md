@@ -194,3 +194,6 @@ Dzielenie z resztą w pamięci, animacja, grupowanie, sprawdzanie, zastosowania 
 
 ## 0.22.0
 Kolejność działań, drabina, wybór działania, kolejne przekształcenia, trening i kartkówka. Poprawki reszty. Testy dodane, CI niepotwierdzone.
+
+## 0.22.1
+Doprecyzowano komunikaty kolejności, uproszczono mnożenie w przykładach i generatorze, dodano test regresji. CI niepotwierdzone.
