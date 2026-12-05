@@ -179,3 +179,6 @@ Poprawki dzielenia po testach nauczyciela; animacja klocków, grupowanie, rozdzi
 
 ## 0.19.2
 Stabilny układ ćwiczeń grupowania, dwa pudełka początkowe, animacja rozdzielania dziesiątek, korekta językowa.
+
+## 0.20.0
+Ile razy więcej, ile razy mniej: paski klocków, trzy typy porównań, rozróżnianie o ile/ile razy, praktyka i kartkówka. Dodano test generatora; wykonanie CI i testy urządzeń niepotwierdzone.
