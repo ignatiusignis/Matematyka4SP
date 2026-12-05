@@ -131,3 +131,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zaakceptowano animowane rozdzielanie, sterowanie przy pudełkach, widoczne działanie, osobny generator zera, stopniowanie końcowych zer i metodę zasłaniania z uzasadnieniem pozycyjnym. Zachowywać wcześniejsze działania w kolejnych krokach demonstracji.
 
 2026-12-05: stałe wymiary pól na klocki w obrębie zadania, start od dwóch pudełek z możliwością dodawania i usuwania ostatniego pustego, animowane rozdzielanie dziesiątek do sześciu grup.
+
+2026-12-05: dzielenie 0.19.2 zaakceptowane wizualnie przez nauczyciela. Zatwierdzona nazwa „Ile razy więcej, ile razy mniej”, demonstracja, manipulacja, samodzielne zadania i porównanie z o ile. Robocze zakresy generatorów do weryfikacji.
