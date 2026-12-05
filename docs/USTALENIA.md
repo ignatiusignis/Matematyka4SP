@@ -97,3 +97,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-04: zaakceptowano dodanie zaokrąglania liczb naturalnych. Roboczy zakres do miliona jako rząd zaokrąglenia, liczby do 100 mln; oś, reguła, praktyka, kartkówka i trening mieszany.
 
 2026-12-04: w demonstracji zaokrąglania przed pytaniem jawnie podać obie sąsiednie pełne liczby i nazwę rzędu; osobny komunikat dla dokładnej wielokrotności.
+
+2026-12-05: dział 2 iteracyjnie, kwadraty i sześciany po mnożeniu; kwadrat z klocków, przewidywanie liczby klocków przed dołożeniem warstwy, następnie zapis potęgi. Dodawanie i odejmowanie w pamięci: różne strategie bez narzucania jednej.
