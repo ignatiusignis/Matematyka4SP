@@ -143,3 +143,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zaakceptowano kolejność działań: drabina nawiasy, potęgi, mnożenie i dzielenie, dodawanie i odejmowanie, od lewej do prawej (na równym poziomie); sześć umiejętności, naturalne wyniki pośrednie, zapis kolejnych przekształceń, wycofanie wsparcia. Dzielenie z resztą zaakceptowane po dopisaniu znaczenia r. i odstępu grafiki.
 
 2026-12-05: kolejność działań: jawnie wyjaśnić pierwszeństwo także wewnątrz nawiasów; od lewej wyłącznie równorzędne działania. Mnożenie w generatorze ograniczone do tabliczki 10×10, aby ćwiczyć kolejność, nie trudne rachunki.
+
+2026-12-05: zaakceptowano pięć umiejętności analizy zadań tekstowych, ręczna baza zamiast generatora, dane i szukane, zbędne i brakujące informacje, plan, pełne rozwiązanie w zeszycie. Pierwsza wersja do testów.
