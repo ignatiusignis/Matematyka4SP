@@ -197,3 +197,6 @@ Kolejność działań, drabina, wybór działania, kolejne przekształcenia, tre
 
 ## 0.22.1
 Doprecyzowano komunikaty kolejności, uproszczono mnożenie w przykładach i generatorze, dodano test regresji. CI niepotwierdzone.
+
+## 0.23.0
+Zadania tekstowe: pięć umiejętności, demonstracje i ćwiczenia z ręcznej bazy. Weryfikacja UI i CI oczekuje.
