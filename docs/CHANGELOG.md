@@ -212,3 +212,6 @@ Planowanie z opisami, samodzielne wyniki częściowe, skrócone dane i szukane. 
 
 ## 0.23.4
 Połączenie umiejętności i automatyczna odpowiedź końcowa. CI do potwierdzenia.
+
+
+Audyt 0.23.4: CI 47542190655: 53/53 testów, build i deploy poprawne, dist 2.4 MB. Dodano regresję działu 2 i wycofanie wskazówek; nowe CI niepotwierdzone. Bez pomiarów urządzeń.
