@@ -185,3 +185,6 @@ Ile razy więcej, ile razy mniej: paski klocków, trzy typy porównań, rozróż
 
 ## 0.20.1
 Czytelniejsze polecenia grupowania, symetryczne przyciski, wyróżnienie zwrotów porównawczych, demonstracja o mniej i razy mniej.
+
+## 0.20.2
+Zapis działania przed wynikiem, odmiana klocków, wyjaśnienia pod właściwymi rysunkami. Testy publikacji do potwierdzenia.
