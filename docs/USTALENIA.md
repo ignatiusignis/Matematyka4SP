@@ -127,3 +127,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: zatwierdzono przejście od mnożenia do potęgi, schemat podstawy i wykładnika, zapis potęg i klawiaturę, kropkę zamiast x (fizyczne *), kwadraty do 10, sześciany rachunkowo do 5, cztery konteksty praktyczne.
 
 2026-12-05: zaakceptowano dzielenie w pamięci: dwa znaczenia dzielenia, nazwy, odwrotność mnożenia, 1 i zero, potęgi dziesięciu, końcowe zera w dzielnej, rozkład, praktyka i kartkówka. Wyłącznie ilorazy naturalne; rozkład dopuszcza różne poprawne pary.
+
+2026-12-05: zaakceptowano animowane rozdzielanie, sterowanie przy pudełkach, widoczne działanie, osobny generator zera, stopniowanie końcowych zer i metodę zasłaniania z uzasadnieniem pozycyjnym. Zachowywać wcześniejsze działania w kolejnych krokach demonstracji.
