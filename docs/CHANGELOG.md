@@ -131,3 +131,6 @@ GitHub Actions 47426734167: npm install, npm test, npm run build, pomiar rozmiar
 
 ## 0.15.0
 Dodawanie i odejmowanie w pamięci, sześć strategii, nazwy elementów, zadania praktyczne i kartkówka. Test generatora dodany; CI i urządzenia do potwierdzenia.
+
+## 0.15.1
+Wspólny panel treści, osiem palet jasnych i ciemnych, lokalne preferencje wyglądu z walidacją i obsługą niedostępnego storage. Obliczony kontrast podstawowego tekstu 10.66–13.57:1; testy jednostkowe dodane. Kontrast wszystkich diagramów i testy urządzeń pozostają do sprawdzenia.
