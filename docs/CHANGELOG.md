@@ -188,3 +188,6 @@ Czytelniejsze polecenia grupowania, symetryczne przyciski, wyróżnienie zwrotó
 
 ## 0.20.2
 Zapis działania przed wynikiem, odmiana klocków, wyjaśnienia pod właściwymi rysunkami. Testy publikacji do potwierdzenia.
+
+## 0.21.0
+Dzielenie z resztą w pamięci, animacja, grupowanie, sprawdzanie, zastosowania i kartkówka. Dodano testy jednostkowe; CI i urządzenia do potwierdzenia.
