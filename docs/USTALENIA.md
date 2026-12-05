@@ -151,3 +151,5 @@ Repozytorium ignatiusignis/dzialaniapisemne, index.html, stanowi wzorzec funkcjo
 2026-12-05: brakujące dane tylko jako informacja z przykładem, bez treningu; w planowaniu i pełnym rozwiązaniu zaznaczanie danych i pytania z automatycznym wypisaniem, bez przepisywania.
 
 2026-12-05: planowanie z wyjaśnieniem celu każdego działania i pierwszą grafiką; pełne rozwiązanie bez podpowiedzi planu; uczeń wpisuje działanie i osobno wynik; skrócone dane i szukane.
+
+2026-12-05: połączono planowanie i pełne rozwiązanie w jedną umiejętność; po poprawnych obliczeniach automatycznie wyświetlić odpowiedź pełnym zdaniem, bez pola opisowego.
